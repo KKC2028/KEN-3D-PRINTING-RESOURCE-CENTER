@@ -56,9 +56,21 @@ class Catalog:
  def pilot(self):return [self.profiles[n] for n in PILOT]
 def app_roots():
  return [normal(os.environ[n]) for n in ('APPDATA','LOCALAPPDATA') if os.environ.get(n)]
+# Only actual QIDI Studio application user profiles are valid destinations.
+STUDIO_DIRS=frozenset(('qidistudio','qidi studio','qidi-studio'))
+FORBIDDEN_DIRS=frozenset(('backup','backups','transactions','system','cache','temp','tmp','archive','archives','reports'))
+def user_profile_path(p,roots,kind):
+ for r in roots:
+  if not inside(p,r):continue
+  parts=p.relative_to(r).parts
+  if len(parts)!=4:continue
+  app,user,profile,leaf=(x.casefold() for x in parts)
+  if app in STUDIO_DIRS and user=='user' and profile not in FORBIDDEN_DIRS and leaf==kind:return True
+ return False
 def validate_dir(p,kind,roots):
  p=normal(p)
- if not p.is_dir() or p.name.lower()!=kind or not any(inside(p,r) and any('qidi' in a.lower() for a in p.relative_to(r).parts[:-1]) for r in roots):raise ValueError('Choose the actual QIDI user '+kind+' folder under AppData.')
+ if kind not in KINDS or not p.is_dir() or not user_profile_path(p,roots,kind):
+  raise ValueError('Choose an active QIDI Studio user '+kind+' folder (AppData/QIDIStudio/user/<profile>/'+kind+'). Backup, transaction and system folders are prohibited.')
  n='KEN TEST '+kind.upper()
  d=json.loads(read_regular(p/(n+'.json')))
  parent='Generic PLA @Qidi X-Max 4 0.4 nozzle' if kind=='filament' else '0.20mm Standard @X-Max 4'
@@ -75,13 +87,17 @@ def discover(roots):
  for r in roots:
   if not r.is_dir():continue
   for top in r.iterdir():
-   if 'qidi' not in top.name.lower() or not top.is_dir() or linked(top):continue
-   for parent,dirs,files in os.walk(top,followlinks=False):
-    dirs[:]=[d for d in dirs if not linked(P(parent)/d)]
-    for k in KINDS:
-     if 'KEN TEST '+k.upper()+'.json' in files:
+   if top.name.casefold() not in STUDIO_DIRS or not top.is_dir() or linked(top):continue
+   # Enumerate only app/user/<profile>/<kind>; never recurse into backups.
+   for users in top.iterdir():
+    if users.name.casefold()!='user' or not users.is_dir() or linked(users):continue
+    for profile in users.iterdir():
+     if not profile.is_dir() or linked(profile) or profile.name.casefold() in FORBIDDEN_DIRS:continue
+     for dest in profile.iterdir():
+      k=dest.name.casefold()
+      if k not in KINDS or not dest.is_dir() or linked(dest):continue
       try:
-       p=validate_dir(parent,k,roots)
+       p=validate_dir(dest,k,roots)
        if p not in found[k]:found[k].append(p)
       except (ValueError,OSError):pass
  return found

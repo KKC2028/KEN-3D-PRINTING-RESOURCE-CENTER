@@ -1,0 +1,15 @@
+"""Shared user-facing notice for the graphical and diagnostic installers."""
+TITLE="Important - QIDI MAX 4 Experimental Profiles"
+NOTICE=(
+ "These community-created profiles are intended only for the QIDI MAX 4 "
+ "(X-Max 4, Direct Drive Standard) and their specified nozzle diameter.\n\n"
+ "After installation, open QIDI Studio, select X-Max 4 and the matching nozzle, "
+ "then find the filament presets in Filaments > User presets > Custom. "
+ "Process presets appear in the Process dropdown under user presets. "
+ "The MAX 4 presets are not intended for the PLUS 5 or any other printer.\n\n"
+ "All profiles are EXPERIMENTAL starting points, not manufacturer-certified or fully print-tested settings. "
+ "Always double-check the selected printer, nozzle diameter, exact filament, build plate, temperatures, "
+ "cooling, flow limits, and process settings against your hardware and the filament manufacturer's instructions. "
+ "Calibrate as needed, review the sliced preview, and test a small print before using a profile for an important job.\n\n"
+ "By continuing, you acknowledge these limitations. No print is started by this installer."
+)
