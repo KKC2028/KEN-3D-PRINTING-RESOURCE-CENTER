@@ -1,0 +1,14 @@
+Candidate,Native parent,Nozzle,Layer height,Status
+KEN 0.08mm Extra Fine @X-Max 4 0.2 nozzle,0.08mm Extra Fine @X-Max 4 0.2 nozzle,0.2,0.08,CANDIDATE
+KEN 0.10mm Standard @X-Max 4 0.2 nozzle,0.10mm Standard @X-Max 4 0.2 nozzle,0.2,0.10,CANDIDATE
+KEN 0.12mm Fine Detail @X-Max 4 0.4 nozzle,0.12mm Fine @X-Max 4,0.4,0.12,CANDIDATE
+KEN 0.20mm Standard @X-Max 4 0.4 nozzle,0.20mm Standard @X-Max 4,0.4,0.20,CANDIDATE
+KEN 0.20mm Structural Strength @X-Max 4 0.4 nozzle,0.20mm Standard @X-Max 4,0.4,0.20,CANDIDATE
+KEN 0.20mm Silk High-Gloss @X-Max 4 0.4 nozzle,0.20mm Standard @X-Max 4,0.4,0.20,CANDIDATE
+KEN 0.20mm TPU Flexible @X-Max 4 0.4 nozzle,0.20mm Standard @X-Max 4,0.4,0.20,CANDIDATE
+KEN 0.30mm Standard @X-Max 4 0.6 nozzle,0.30mm Standard @X-Max 4 0.6 nozzle,0.6,0.30,CANDIDATE
+KEN 0.30mm Structural Strength @X-Max 4 0.6 nozzle,0.30mm Standard @X-Max 4 0.6 nozzle,0.6,0.30,CANDIDATE
+KEN 0.30mm TPU Flexible @X-Max 4 0.6 nozzle,0.30mm Standard @X-Max 4 0.6 nozzle,0.6,0.30,CANDIDATE
+KEN 0.40mm Standard @X-Max 4 0.8 nozzle,0.40mm Standard @X-Max 4 0.8 nozzle,0.8,0.40,CANDIDATE
+KEN 0.40mm Heavy Structural @X-Max 4 0.8 nozzle,0.40mm Standard @X-Max 4 0.8 nozzle,0.8,0.40,CANDIDATE
+KEN 0.20mm Standard 3 Walls 30pct Gyroid @X-Max 4 0.4 nozzle,0.20mm Standard @X-Max 4,0.4,0.20,CANDIDATE

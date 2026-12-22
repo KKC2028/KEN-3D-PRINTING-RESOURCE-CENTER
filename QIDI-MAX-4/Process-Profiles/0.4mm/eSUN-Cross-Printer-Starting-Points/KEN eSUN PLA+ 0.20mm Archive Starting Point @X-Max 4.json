@@ -1,0 +1,22 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @X-Max 4",
+    "initial_layer_infill_speed": [
+        "60"
+    ],
+    "inner_wall_speed": [
+        "250"
+    ],
+    "name": "KEN eSUN PLA+ 0.20mm Archive Starting Point @X-Max 4",
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "KEN eSUN PLA+ 0.20mm Archive Starting Point @X-Max 4",
+    "sparse_infill_speed": [
+        "250"
+    ],
+    "version": "2.7.2.73"
+}

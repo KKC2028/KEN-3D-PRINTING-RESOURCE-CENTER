@@ -1,0 +1,28 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @X-Max 4",
+    "initial_layer_infill_speed": [
+        "50"
+    ],
+    "inner_wall_speed": [
+        "150"
+    ],
+    "internal_solid_infill_speed": [
+        "150"
+    ],
+    "name": "KEN eSUN PA12-CF 0.20mm Archive Starting Point @X-Max 4",
+    "outer_wall_speed": [
+        "120"
+    ],
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "KEN eSUN PA12-CF 0.20mm Archive Starting Point @X-Max 4",
+    "sparse_infill_speed": [
+        "150"
+    ],
+    "version": "2.7.2.73"
+}

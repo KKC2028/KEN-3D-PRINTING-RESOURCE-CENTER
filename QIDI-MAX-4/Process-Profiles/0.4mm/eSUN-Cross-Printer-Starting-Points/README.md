@@ -1,0 +1,28 @@
+# QIDI MAX 4 — 0.4mm process presets
+
+**EXPERIMENTAL** — select correct nozzle, Standard flow and suitable filament. Install matching JSON and INFO together.
+
+​18 adaptations from explicit cross-printer process settings, not original factory presets. 0.20 mm Standard parent supplies other settings. Review material-specific speed limits and calibrate. [Conversion inventory](../../eSUN_Conversion_Inventory.csv).
+
+| Preset | Layer mm | Walls | Infill | Pattern | JSON | INFO |
+|---|---:|---:|---:|---|---|---|
+| KEN eSUN PLA+ 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA%2B%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA%2B%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA+HS 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA%2BHS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA%2BHS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-Basic 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-Basic%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-Basic%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-HS 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-HS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-HS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-Matte 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-Matte%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-Matte%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-Silk 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-Silk%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-Silk%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-ST 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-ST%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-ST%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PLA-CF 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PLA-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PLA-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PETG 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PETG%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PETG%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PETG-HS 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PETG-HS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PETG-HS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PETG-CF 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PETG-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PETG-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN ABS 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20ABS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20ABS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN ABS+HS 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20ABS%2BHS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20ABS%2BHS%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN ASA+ 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20ASA%2B%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20ASA%2B%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PA12-CF 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PA12-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PA12-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PA6-CF 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PA6-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PA6-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN PET-CF 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20PET-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20PET-CF%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+| KEN eSUN TPU-95A 0.20mm Archive Starting Point @X-Max 4 | Inherited | Inherited | Inherited | Inherited | [JSON](KEN%20eSUN%20TPU-95A%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.json) | [INFO](KEN%20eSUN%20TPU-95A%200.20mm%20Archive%20Starting%20Point%20%40X-Max%204.info) |
+
+[Installation](../../INSTALLATION.md)

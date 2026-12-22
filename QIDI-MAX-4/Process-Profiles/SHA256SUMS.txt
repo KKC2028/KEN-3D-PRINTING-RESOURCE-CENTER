@@ -1,0 +1,74 @@
+8ae39eb23c8b48549dbaf5fd7756d3b8c40a38d26c4f06a988c256ae2ccdb7f1  0.2mm/KEN 0.08mm Extra Fine @X-Max 4 0.2 nozzle.info
+4555d19ca615516f64cf91ec40c6e18d24d5001d81e649ab403540eb56fe1831  0.2mm/KEN 0.08mm Extra Fine @X-Max 4 0.2 nozzle.json
+485ff34aa321756e6c7698c01ff03ee511f1e0827a763e8ea1bbda4d3132373e  0.2mm/KEN 0.10mm Standard @X-Max 4 0.2 nozzle.info
+8c9ee0b83196a238298f54d278ee87bf957d70c4da4c2905711f31d081bba054  0.2mm/KEN 0.10mm Standard @X-Max 4 0.2 nozzle.json
+664ed788d47e7ab35ba0ddb93949ab98328d756046bc4ce19b2e48a60ac572f0  0.2mm/README.md
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.12mm Fine Detail @X-Max 4 0.4 nozzle.info
+5697a7d3e93eebbc1b842e45bdfe37eeec5ab505c31863f7fcb20c8e56bee184  0.4mm/KEN 0.12mm Fine Detail @X-Max 4 0.4 nozzle.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.20mm Silk High-Gloss @X-Max 4 0.4 nozzle.info
+fae2567d584a407c9810f4cc32b4f99ed61c379d5fa348c069654d088ac319d0  0.4mm/KEN 0.20mm Silk High-Gloss @X-Max 4 0.4 nozzle.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.20mm Standard 3 Walls 30pct Gyroid @X-Max 4 0.4 nozzle.info
+0b71999eb8711489457a61775b73b1f3a9513bcb3f720ce62954e39c04d8fbff  0.4mm/KEN 0.20mm Standard 3 Walls 30pct Gyroid @X-Max 4 0.4 nozzle.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.20mm Standard @X-Max 4 0.4 nozzle.info
+9f8656c320562e93626f93d9e4f81bc1e04fa3abb6e4e04073c4631a38cf20bd  0.4mm/KEN 0.20mm Standard @X-Max 4 0.4 nozzle.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.20mm Structural Strength @X-Max 4 0.4 nozzle.info
+9ee4fb967e6b90de7a23d9b63d9627fd0fded014d84c1ef722a4870b171ae9fc  0.4mm/KEN 0.20mm Structural Strength @X-Max 4 0.4 nozzle.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/KEN 0.20mm TPU Flexible @X-Max 4 0.4 nozzle.info
+c274db85e4984832b8dd28624e3d7214616e4bb8b11da8dc5e8a43739d3c814c  0.4mm/KEN 0.20mm TPU Flexible @X-Max 4 0.4 nozzle.json
+713a24767cb8eaf70cafee00fcf6dae72b2f4a5df87d2b988cc9f82d6b75efa7  0.4mm/README.md
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ABS 0.20mm Archive Starting Point @X-Max 4.info
+f2d02ea2da2b0731a4b5e515bd6974d8e1e8890024e97302f79b4138901e56d0  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ABS 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ABS+HS 0.20mm Archive Starting Point @X-Max 4.info
+6317804695acb1406f31da390ad8e2f5745fd62a4d53a42a3a07f5776206e143  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ABS+HS 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ASA+ 0.20mm Archive Starting Point @X-Max 4.info
+1f2defa325f4a64569192bf84b13accb48a00fa63bd8c8185ea3cb6b5eda6535  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN ASA+ 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PA12-CF 0.20mm Archive Starting Point @X-Max 4.info
+ae6ae4c364fed75d7294ea75bf91d55df68138eb52ead60ce0148ce4120d475a  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PA12-CF 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PA6-CF 0.20mm Archive Starting Point @X-Max 4.info
+b48d0e5ba9564307d05c01bd398cc89b5743b828980bbb80a994318925dd38c8  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PA6-CF 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PET-CF 0.20mm Archive Starting Point @X-Max 4.info
+9cfbf084a986759462d716587af0a6dce55dfc550c88e856545ce48137ec7803  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PET-CF 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG 0.20mm Archive Starting Point @X-Max 4.info
+5b04cf8f45ee4cd00099f8c69cc7efd843e62700f89d03fe25be84f29bc6fade  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG-CF 0.20mm Archive Starting Point @X-Max 4.info
+360fb71d4771e50964167c60b406b99650d3cad31fee61f25176ce5804aa61e9  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG-CF 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG-HS 0.20mm Archive Starting Point @X-Max 4.info
+11915c3f38b29ad51e2f698639ef727b49fa77f43db8a4c2399d67caa20cd929  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PETG-HS 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA+ 0.20mm Archive Starting Point @X-Max 4.info
+20136a99b3015368a607404af46bb134db94a31d859a248bf606a8c86be4311a  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA+ 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA+HS 0.20mm Archive Starting Point @X-Max 4.info
+86073d14ab330a8e454894d931440182738a60fc1627d3cf18d08daf26e33688  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA+HS 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Basic 0.20mm Archive Starting Point @X-Max 4.info
+5bb8cbba3e2f08f0f7304e1269c0554e3ed747817dda7b47e11482d3e06111f8  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Basic 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-CF 0.20mm Archive Starting Point @X-Max 4.info
+9efbb5a581cae38fd7b949a270d5485110bee0164715cfadd70cd2f59e23c98e  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-CF 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-HS 0.20mm Archive Starting Point @X-Max 4.info
+f7c333f10b14c377f040d3284b58bcda71638e46a25d0f97fdb4e6c1f3fac321  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-HS 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Matte 0.20mm Archive Starting Point @X-Max 4.info
+8d0dbdbbce3e750b4158199cdef2e6bc14a352d01fe66a558d2e7e850d3df594  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Matte 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-ST 0.20mm Archive Starting Point @X-Max 4.info
+3ecef4b52bcd8f78de6f40dc25441b6cfad0c160a7960a89bba7de931467a5be  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-ST 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Silk 0.20mm Archive Starting Point @X-Max 4.info
+e51d92d56bf0c068fa66745e7df2ea941fe45e557a4591fa03c9e45dc6b4831f  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN PLA-Silk 0.20mm Archive Starting Point @X-Max 4.json
+b2d58765077b835e9c7e5163c4c067eca9a1a4c3d8792e6b408671a4e8ffe496  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN TPU-95A 0.20mm Archive Starting Point @X-Max 4.info
+c267efa131a812c4b1a47213a82f8808015e1acb6859d3b469e7e2d78a130cbf  0.4mm/eSUN-Cross-Printer-Starting-Points/KEN eSUN TPU-95A 0.20mm Archive Starting Point @X-Max 4.json
+976a9962abaf8936d93c18cf2ac5b4a8ef3e076804ffac91e0a333b76e01f2d1  0.4mm/eSUN-Cross-Printer-Starting-Points/README.md
+f333d07ad612d70622d52606feaded4d09d343e298acfa00037226d114a52a3f  0.6mm/KEN 0.30mm Standard @X-Max 4 0.6 nozzle.info
+e109d3dd9504803752c34fbc57d5d72ea43aee7a854e4243f7121ce870a42de2  0.6mm/KEN 0.30mm Standard @X-Max 4 0.6 nozzle.json
+f333d07ad612d70622d52606feaded4d09d343e298acfa00037226d114a52a3f  0.6mm/KEN 0.30mm Structural Strength @X-Max 4 0.6 nozzle.info
+0868c0027887ccf6c6ba24e17287e68016039a31cd2c6c920fd3f4c23219cce5  0.6mm/KEN 0.30mm Structural Strength @X-Max 4 0.6 nozzle.json
+f333d07ad612d70622d52606feaded4d09d343e298acfa00037226d114a52a3f  0.6mm/KEN 0.30mm TPU Flexible @X-Max 4 0.6 nozzle.info
+00867eb05942cf2c345dbd11194b388641ab5e821d800a6581c2559a150c3e6b  0.6mm/KEN 0.30mm TPU Flexible @X-Max 4 0.6 nozzle.json
+627451bd0e17c2659cc84a6f290dba06abfd12256c6439fcd4be85822f03ce8c  0.6mm/README.md
+271fa404d8e0780556e169bdcb958ea0dfad70b83d6216ceaaceedab2e317adc  0.8mm/KEN 0.40mm Heavy Structural @X-Max 4 0.8 nozzle.info
+1c07dbd04f32caee21a3bd22d83fd5a1cce4cd832ec609565f5c430f4b13f6cc  0.8mm/KEN 0.40mm Heavy Structural @X-Max 4 0.8 nozzle.json
+271fa404d8e0780556e169bdcb958ea0dfad70b83d6216ceaaceedab2e317adc  0.8mm/KEN 0.40mm Standard @X-Max 4 0.8 nozzle.info
+848c83c99391869a59acb0db53dfc630f082cb093a1a626f312ac2f70c8c7dfe  0.8mm/KEN 0.40mm Standard @X-Max 4 0.8 nozzle.json
+f00a2743efe4c2d25d50d43747808d6bacccfb1df55cf6abf9d606abf90c680d  0.8mm/README.md
+6a7e214edd433a0df49da730dae915252d27ddd137a3e2c16ac346b04dd25d2b  Download-SHA256.txt
+df13c567e4abbd4e779b4756cda3b38e2faf018e7ab5fd347575cde96404c54f  INSTALLATION.md
+10e49bcd79b380c5638cf177009c186cd751bf7cc915ea854fd135a6f20e9882  Process_Inventory.csv
+9f6e937dbcd703fd7aa68aeb5ca9fbd0c14d5510f8fe1a6172fc9603368126be  Profile_Manifest.csv
+8d9dc1fc887b33a652565ce4fde1a67ca6fe5e9d26aac1de8b0d4cde402577b9  README.md
+82c19dff1da2a0f2045105d264642694d8765857b57e07ea90ae916b12d614bf  VALIDATION.md
+c3a903c56036216781482bb103c91405b44744396db3e165b9791ddc9c318688  eSUN_Conversion_Inventory.csv

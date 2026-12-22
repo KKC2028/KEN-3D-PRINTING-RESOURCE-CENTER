@@ -1,0 +1,40 @@
+{
+    "bottom_shell_layers": "3",
+    "from": "User",
+    "inherits": "0.20mm Standard @X-Max 4",
+    "initial_layer_line_width": "0.48",
+    "initial_layer_print_height": "0.20",
+    "initial_layer_speed": [
+        "40"
+    ],
+    "inner_wall_line_width": "0.45",
+    "inner_wall_speed": [
+        "140"
+    ],
+    "layer_height": "0.20",
+    "line_width": "0.42",
+    "name": "KEN 0.20mm Silk High-Gloss @X-Max 4 0.4 nozzle",
+    "outer_wall_line_width": "0.42",
+    "outer_wall_speed": [
+        "50"
+    ],
+    "print_extruder_id": [
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "print_settings_id": "KEN 0.20mm Silk High-Gloss @X-Max 4 0.4 nozzle",
+    "sparse_infill_density": "15%",
+    "sparse_infill_line_width": "0.45",
+    "sparse_infill_pattern": "gyroid",
+    "sparse_infill_speed": [
+        "180"
+    ],
+    "top_shell_layers": "4",
+    "travel_speed": [
+        "450"
+    ],
+    "version": "2.7.2.73",
+    "wall_loops": "3"
+}
