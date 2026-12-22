@@ -19,6 +19,7 @@ Download individual filament profiles or complete manufacturer packages, includi
 
 ## 🔧 Supported Nozzle Sizes
 
+
 - 0.2 mm
 - 0.4 mm
 - 0.6 mm
