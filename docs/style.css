@@ -9,3 +9,6 @@
 .available{background:#d9efe8;color:#145645}.planned{background:#fff0d0;color:#76500b}
 #max4,#brands{scroll-margin-top:16px}
 @media(max-width:650px){.printer-grid{grid-template-columns:1fr}.printer-card{padding:18px}.printer-card h2{font-size:1.65rem}}
+
+/* Printer selection photographs, supplied by the site maintainer. */
+.printer-photo{width:100%;height:clamp(190px,32vw,290px);display:grid;place-items:center;margin:10px 0 12px;background:#fff;overflow:hidden}.printer-photo img{display:block;width:100%;height:100%;min-height:0;max-height:290px;object-fit:contain;object-position:center}
