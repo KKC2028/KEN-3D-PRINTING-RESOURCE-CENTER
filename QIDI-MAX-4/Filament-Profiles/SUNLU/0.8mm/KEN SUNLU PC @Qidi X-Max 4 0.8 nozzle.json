@@ -1,0 +1,54 @@
+{
+    "chamber_temperatures": [
+        "65"
+    ],
+    "close_fan_the_first_x_layers": [
+        "5"
+    ],
+    "fan_max_speed": [
+        "20"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "0.96"
+    ],
+    "filament_max_volumetric_speed": [
+        "10"
+    ],
+    "filament_settings_id": [
+        "KEN SUNLU PC @Qidi X-Max 4 0.8 nozzle"
+    ],
+    "filament_type": [
+        "PC"
+    ],
+    "filament_vendor": [
+        "SUNLU"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "105"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "110"
+    ],
+    "inherits": "Generic PC @Qidi X-Max 4 0.8 nozzle",
+    "name": "KEN SUNLU PC @Qidi X-Max 4 0.8 nozzle",
+    "nozzle_temperature": [
+        "285"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "290"
+    ],
+    "textured_plate_temp": [
+        "105"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "110"
+    ],
+    "version": "2.7.2.73"
+}
