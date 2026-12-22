@@ -5,7 +5,7 @@
 ![Status](https://img.shields.io/badge/Project-Active-brightgreen)
 ![Access](https://img.shields.io/badge/Access-Free-blue)
 ![Community](https://img.shields.io/badge/Community-Supported-orange)
-![Version](https://img.shields.io/badge/Version-1.0.0-blue)
+![Version](https://img.shields.io/badge/Version-1.0.1-blue)
 
 ---
 
@@ -15,9 +15,25 @@ Welcome to the KEN 3D Printing Resource Center!
 
 This independent community project is dedicated to helping 3D printing enthusiasts, beginners, experienced users, technicians and developers.
 
-Our goal is to provide a centralized location for free downloadable resources, practical documentation, printer configurations, filament profiles, calibration procedures and troubleshooting solutions.
+Our goal is to provide a centralized location for free downloadable resources, practical documentation, printer configurations, filament profiles, calibration procedures, schematics, repairs, modifications and troubleshooting solutions.
 
-Knowledge should be shared.
+**Knowledge should be shared.**
+
+---
+
+## 🚀 Quick Navigation
+
+| Resource | Access |
+|---|---|
+| 🖨️ QIDI MAX 4 | [Open Resource Library](./QIDI-MAX-4/) |
+| 🖨️ QIDI PLUS 5 | [Open Resource Library](./QIDI-PLUS-5/) |
+| 📚 General 3D Printing Guides | [Open Documentation](./General-3D-Printing-Guides/) |
+| 🛠️ Software and Utilities | [Open Software Library](./Software-and-Utilities/) |
+| 📥 Download Releases | [View Releases](../../releases) |
+| 💬 Help and Requests | [Open Issues](../../issues) |
+| 📋 Project Updates | [View Changelog](./CHANGELOG.md) |
+| 🤝 Community Contributions | [Contribution Guidelines](./CONTRIBUTING.md) |
+| ⚠️ Disclaimer | [Read Disclaimer](./DISCLAIMER.md) |
 
 ---
 
@@ -25,42 +41,52 @@ Knowledge should be shared.
 
 | Manufacturer | Printer Model | Project Status |
 |---|---|---|
-| QIDI Technology | QIDI MAX 4 | Under Development |
-| QIDI Technology | QIDI PLUS 5 | Under Development |
-| Bambu Lab | Future Expansion | Planned |
+| QIDI Technology | [QIDI MAX 4](./QIDI-MAX-4/) | Under Development |
+| QIDI Technology | [QIDI PLUS 5](./QIDI-PLUS-5/) | Under Development |
+| QIDI Technology | Q3D | Planned |
+| QIDI Technology | Q2 | Planned |
+| QIDI Technology | Q2C | Planned |
+| MakeBuddy | Smart 5 | Planned |
+| Bambu Lab | H2C | Planned |
 | Other Manufacturers | Future Expansion | Planned |
 
 ---
 
-## 📂 Resource Library
+## 📂 QIDI MAX 4 Resource Library
 
-### QIDI MAX 4
+### [➡️ OPEN QIDI MAX 4 LIBRARY](./QIDI-MAX-4/)
 
-- Filament Profiles
-- Print Process Profiles
-- Machine Profiles
-- Nozzle Configurations
-- Calibration Procedures
-- Troubleshooting Guides
-- Hardware and Repair Information
-- Firmware Information
-- STL and 3MF Files
-- Installation Instructions
-- PDF Documentation
+| Category | Access |
+|---|---|
+| 🧵 Filament Profiles | [Browse Files](./QIDI-MAX-4/Filament-Profiles/) |
+| ⚙️ Print Process Profiles | [Browse Files](./QIDI-MAX-4/Process-Profiles/) |
+| 🖨️ Machine Profiles | [Browse Files](./QIDI-MAX-4/Machine-Profiles/) |
+| 📐 Calibration Procedures | [Browse Guides](./QIDI-MAX-4/Calibration/) |
+| 🔍 Troubleshooting | [Browse Guides](./QIDI-MAX-4/Troubleshooting/) |
+| 🔧 Hardware, Schematics and Repairs | [Browse Resources](./QIDI-MAX-4/Hardware-and-Repairs/) |
+| 💾 Firmware Information | [Browse Resources](./QIDI-MAX-4/Firmware-Information/) |
+| 🛠️ Modifications and Upgrades | [Browse Resources](./QIDI-MAX-4/Mods-and-Upgrades/) |
+| 📦 STL and 3MF Models | [Browse Models](./QIDI-MAX-4/STL-and-3MF/) |
+| 📚 Documentation | [Browse Documents](./QIDI-MAX-4/Documentation/) |
 
-### QIDI PLUS 5
+---
 
-- Filament Profiles
-- Print Process Profiles
-- Machine Profiles
-- Nozzle Configurations
-- Calibration Procedures
-- Troubleshooting Guides
-- Hardware and Repair Information
-- Firmware Information
-- STL and 3MF Files
-- Installation Instructions
-- PDF Documentation
+## 📂 QIDI PLUS 5 Resource Library
+
+### [➡️ OPEN QIDI PLUS 5 LIBRARY](./QIDI-PLUS-5/)
+
+| Category | Access |
+|---|---|
+| 🧵 Filament Profiles | [Browse Files](./QIDI-PLUS-5/Filament-Profiles/) |
+| ⚙️ Print Process Profiles | [Browse Files](./QIDI-PLUS-5/Process-Profiles/) |
+| 🖨️ Machine Profiles | [Browse Files](./QIDI-PLUS-5/Machine-Profiles/) |
+| 📐 Calibration Procedures | [Browse Guides](./QIDI-PLUS-5/Calibration/) |
+| 🔍 Troubleshooting | [Browse Guides](./QIDI-PLUS-5/Troubleshooting/) |
+| 🔧 Hardware, Schematics and Repairs | [Browse Resources](./QIDI-PLUS-5/Hardware-and-Repairs/) |
+| 💾 Firmware Information | [Browse Resources](./QIDI-PLUS-5/Firmware-Information/) |
+| 🛠️ Modifications and Upgrades | [Browse Resources](./QIDI-PLUS-5/Mods-and-Upgrades/) |
+| 📦 STL and 3MF Models | [Browse Models](./QIDI-PLUS-5/STL-and-3MF/) |
+| 📚 Documentation | [Browse Documents](./QIDI-PLUS-5/Documentation/) |
 
 ---
 
@@ -73,7 +99,7 @@ Knowledge should be shared.
 | 0.6 mm | Faster Printing |
 | 0.8 mm | Large Parts and High Flow |
 
-Profile availability will vary by printer, material and nozzle size.
+Profile availability depends on printer, material and nozzle compatibility.
 
 ---
 
@@ -81,49 +107,36 @@ Profile availability will vary by printer, material and nozzle size.
 
 Planned filament profile library:
 
-- Bambu Lab
-- Creality
-- ELEGOO
-- eSUN
-- Flashforge
-- Geeetech
-- IEMAI
-- Inland
-- Inslogic
-- Overture
-- Polymaker
-- QIDI
-- Siraya Tech
-- Snapmaker
-- SOLEYIN
-- SUNLU
-- UGUESS
-- Additional Manufacturers
+| | | |
+|---|---|---|
+| Anycubic | Bambu Lab | Creality |
+| ELEGOO | eSUN | Flashforge |
+| FRUCINDRA | Geeetech | IEMAI |
+| Inland | Inslogic | Overture |
+| Polymaker | QIDI | Siraya Tech |
+| Snapmaker | SOLEYIN | SUNLU |
+| UGUESS | Additional Brands | Community Requests |
 
 ### Material Categories
 
-- PLA
-- PLA+
-- High-Speed PLA
-- PETG
-- PETG+
-- High-Speed PETG
-- ABS
-- ASA
-- TPU
+- PLA / PLA+ / High-Speed PLA
+- PETG / PETG+ / High-Speed PETG
+- ABS / ASA
+- TPU / Flexible Materials
 - Nylon / PA
 - Polycarbonate / PC
 - Carbon Fiber Reinforced Materials
 - Glass Fiber Reinforced Materials
 - Engineering Materials
+- Specialty Filaments
 
 ---
 
-## 📥 Downloads
+## 📥 Download Center
 
-Downloadable resources will be added as they become available.
+### [➡️ VIEW ALL PUBLISHED RELEASES](../../releases)
 
-Planned file formats:
+Resources will be published as they become available.
 
 | Format | Description |
 |---|---|
@@ -136,21 +149,17 @@ Planned file formats:
 | 3MF | 3D Printing Project Files |
 | TXT | Additional Information |
 
-Visit the [Releases](../../releases) section for published download packages.
-
 ---
 
 ## 📋 Profile Verification
 
-Resources will be identified using the following classifications:
-
 | Classification | Description |
 |---|---|
-| TESTED | Physically tested on the specified printer |
-| EXPERIMENTAL | Requires additional testing |
-| COMMUNITY | Submitted by community members |
-| REFERENCE | Provided for informational purposes |
-| PLANNED | Not yet available |
+| 🟢 TESTED | Physically tested on the specified printer |
+| 🟡 EXPERIMENTAL | Requires additional testing |
+| 🔵 COMMUNITY | Submitted by community members |
+| ⚪ REFERENCE | Provided for informational purposes |
+| ⚫ PLANNED | Not yet available |
 
 Where available, downloadable packages will include:
 
@@ -162,6 +171,7 @@ Where available, downloadable packages will include:
 - Installation Instructions
 - Known Limitations
 - SHA-256 File Checksums
+- Author and Source Attribution
 
 ---
 
@@ -169,14 +179,16 @@ Where available, downloadable packages will include:
 
 This project aims to provide transparent and trustworthy resources.
 
-Users are encouraged to:
+Before using downloaded resources:
 
 - Review downloaded files before installation.
-- Verify published checksums when available.
+- Verify published SHA-256 checksums when available.
 - Scan downloaded software with antivirus tools.
 - Back up existing printer configurations.
 - Review all settings before starting a print.
 - Never upload personal information or credentials.
+- Verify firmware and hardware compatibility.
+- Never disable printer safety protections.
 
 ---
 
@@ -189,17 +201,33 @@ You can help by:
 - Reporting Problems
 - Requesting Filament Profiles
 - Sharing Tested Settings
+- Contributing Schematics and Repair Information
+- Sharing Printer Modifications
 - Suggesting Improvements
 - Contributing Documentation
 - Reporting Compatibility Issues
 
-Visit the [Issues](../../issues) section to submit feedback or requests.
+### [➡️ SUBMIT A REQUEST OR REPORT AN ISSUE](../../issues/new)
+
+Please review our [Contribution Guidelines](./CONTRIBUTING.md) before submitting resources.
+
+---
+
+## 📢 Project Updates
+
+Follow this repository using the GitHub **Watch** button to receive notifications according to your notification settings.
+
+Use the **Star** button if you find this resource helpful.
+
+- [Project Changelog](./CHANGELOG.md)
+- [Published Releases](../../releases)
+- [Community Issues](../../issues)
 
 ---
 
 ## ⚠️ Disclaimer
 
-This is an independent community project and is not officially affiliated with QIDI Technology, Bambu Lab or any other manufacturer.
+This is an independent community project and is not officially affiliated with QIDI Technology, Bambu Lab, MakeBuddy or any other manufacturer.
 
 All manufacturer names, product names and trademarks belong to their respective owners.
 
@@ -209,13 +237,15 @@ Always verify printer compatibility, temperature limits, material requirements a
 
 Third-party resources remain subject to their respective licenses and redistribution permissions.
 
+[Read the full project disclaimer](./DISCLAIMER.md).
+
 ---
 
 ## ❤️ Our Mission
 
-To help the 3D printing community save time, reduce frustration, improve print quality and share practical knowledge.
+To help the 3D printing community save time, reduce frustration, improve print quality, repair equipment and share practical knowledge.
 
-Free resources. Shared knowledge. Community improvement.
+**Free resources. Shared knowledge. Community improvement.**
 
 ---
 
