@@ -1,0 +1,20 @@
+test_catalog (__main__.CoreTests.test_catalog) ... ok
+test_conflict (__main__.CoreTests.test_conflict) ... ok
+test_corrupt_zip (__main__.CoreTests.test_corrupt_zip) ... ok
+test_detect (__main__.CoreTests.test_detect) ... ok
+test_failure_rollback (__main__.CoreTests.test_failure_rollback) ... ok
+test_full_install_rollback (__main__.CoreTests.test_full_install_rollback) ... ok
+test_link_conflict (__main__.CoreTests.test_link_conflict) ... ok
+test_modified_rollback (__main__.CoreTests.test_modified_rollback) ... ok
+test_pilot_and_duplicate (__main__.CoreTests.test_pilot_and_duplicate) ... ok
+test_wrong_location (__main__.CoreTests.test_wrong_location) ... ok
+test_wrong_version (__main__.CoreTests.test_wrong_version) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 10.103s
+
+OK
+
+Additional check: actual user-supplied KEN TEST FILAMENT and KEN TEST PROCESS JSON/INFO pairs validated in temporary simulated QIDI user folders. New two-preset pilot installed and rolled back, preserving detection anchors: PASS. Private source exports not included.
+Python compilation: PASS (ken_core.py, ken_installer.py, test_core.py).
+Environment: Linux simulated folders, not Windows or QIDI Studio.
