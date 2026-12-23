@@ -1,0 +1,26 @@
+Mechanical Properties
+Tensile Strength (X-Y)46 MPa
+Tensile Strength (Z)37.3 MPa
+Tensile Modulus (X-Y)3099.4 MPa
+Tensile Modulus (Z)2689.8 MPa
+Elongation at Break (X-Y)21.5 %
+Elongation at Break (Z)4.2 %
+Flexural Strength (X-Y)76.5 MPa
+Flexural Strength (Z)56.7 MPa
+Flexural Modulus (X-Y)2868.2 MPa
+Flexural Modulus (Z)2343.7 MPa
+Charpy Impact (Notched, X-Y)3.7 kJ/m²
+Charpy Impact (Unnotched, X-Y)20.1 kJ/m²
+Charpy Impact (Unnotched, Z)15.4 kJ/m²
+Thermal Properties
+Vicat Softening Temp61 °C
+Melting Temperature164 °C
+Physical Properties
+Density1.23 g/cm³
+Melt Flow Rate15.4 g/10min
+Printing Properties
+Print Temp (Min)190 °C
+Print Temp (Max)230 °C
+Bed Temp (Min)25 °C
+Bed Temp (Max)60 °C
+Max Print Speed300 mm/s
