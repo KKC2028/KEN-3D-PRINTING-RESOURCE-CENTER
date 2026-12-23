@@ -43,3 +43,24 @@ Melting Temperature, 10 °C/min ISO 11375-3 120 °C
 Glass Transition Temperature, 10 °C/min ISO 11375-3 108 °C
 Heat Deflection Temperature at 0.45 MPa ISO 75 98°C
 Percentage Shrinkage at 23 °C ISO 294 0.4 - 0.9 %
+
+-------------------------
+Tensile Strength (X-Y)52.4 MPa
+Elongation at Break (X-Y)21.4 %
+Flexural Strength (X-Y)75.2 MPa
+Flexural Modulus (X-Y)2162 MPa
+Izod Impact (Notched, X-Y)18.33 kJ/m²
+Thermal Properties
+HDT @ 0.45 MPa98 °C
+Glass Transition (Tg)108 °C
+Melting Temperature120 °C
+Physical Properties
+Density1.05 g/cm³
+Printing Properties
+Print Temp (Min)250 °C
+Print Temp (Max)280 °C
+Bed Temp (Min)80 °C
+Bed Temp (Max)100 °C
+Max Print Speed200 mm/s
+
+
