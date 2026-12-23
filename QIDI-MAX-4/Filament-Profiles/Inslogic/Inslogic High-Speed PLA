@@ -18,3 +18,17 @@ Bed Temperature 50 - 60 °C
 Cooling Fan Speed 100%
 
 Bed Type Textured PEI Sheet, Cool Plate
+
+Flexural Modulus (X-Y)2390 MPa
+
+Tensile Strength (X-Y)55.4 MPa
+Elongation at Break (X-Y)15.2 %
+Izod Impact (Notched, X-Y)6.01 kJ/m²
+Flexural Strength (X-Y)77.2 MPa
+
+Print Temp (Min)190 °C
+Print Temp (Max)260 °C
+Bed Temp (Min)50 °C
+Bed Temp (Max)60 °C
+Max Print Speed600 mm/s
+
