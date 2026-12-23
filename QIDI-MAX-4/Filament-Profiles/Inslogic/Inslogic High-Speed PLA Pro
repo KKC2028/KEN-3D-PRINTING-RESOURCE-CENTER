@@ -17,3 +17,23 @@ Bed Temperature 50 - 60 °C
 Cooling Fan Speed 100%
 
 Bed Type Textured PEI Sheet
+
+----------------------------
+
+Mechanical Properties
+Tensile Strength (X-Y)42 MPa
+Elongation at Break (X-Y)7.6 %
+Flexural Strength (X-Y)75 MPa
+Flexural Modulus (X-Y)3500 MPa
+Izod Impact (Notched, X-Y)11.2 kJ/m²
+Thermal Properties
+HDT @ 0.45 MPa55 °C
+Melting Temperature167 °C
+Physical Properties
+Density1.26 g/cm³
+Printing Properties
+Print Temp (Min)200 °C
+Print Temp (Max)260 °C
+Bed Temp (Min)50 °C
+Bed Temp (Max)60 °C
+Max Print Speed600 mm/s
