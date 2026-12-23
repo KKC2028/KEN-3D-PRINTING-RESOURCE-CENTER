@@ -1,0 +1,27 @@
+Mechanical Properties
+Tensile Strength (X-Y)35.66 MPa
+Tensile Strength (Z)25.41 MPa
+Tensile Modulus (X-Y)2320 MPa
+Young's modulus in the X-Y plane. Measures stiffness — how much the material resists elastic deformation under tension. Higher = stiffer, less flex.
+Tensile Modulus (Z)2100 MPa
+Elongation at Break (X-Y)6.72 %
+Elongation at Break (Z)1.81 %
+Flexural Strength (X-Y)63.29 MPa
+Flexural Strength (Z)45.12 MPa
+Flexural Modulus (X-Y)2500 MPa
+Flexural Modulus (Z)2210 MPa
+Charpy Impact (Notched, X-Y)10.51 kJ/m²
+Thermal Properties
+HDT @ 0.45 MPa118.1 °C
+HDT @ 1.8 MPa113.1 °C
+Vicat Softening Temp127.4 °C
+Glass Transition (Tg)126.3 °C
+Physical Properties
+Density1.06 g/cm³
+Melt Flow Rate6.6 g/10min
+Printing Properties
+Print Temp (Min)270 °C
+Print Temp (Max)300 °C
+Bed Temp (Min)120 °C
+Bed Temp (Max)120 °C
+Max Print Speed200 mm/s
