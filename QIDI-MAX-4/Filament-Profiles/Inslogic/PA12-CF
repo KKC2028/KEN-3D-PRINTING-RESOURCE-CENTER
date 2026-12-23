@@ -38,3 +38,24 @@ Density ISO 1183 1.0466 g/cm3
 Melting Temperature, 10 °C/min ISO 11375-3 226 °C
 Glass Transition Temperature, 10 °C/min ISO 11375-3 99 °C
 Heat Deflection Temperature at 0.45 MPa ISO 75 177 °C
+----------------------------------------------------
+
+Mechanical Properties
+Tensile Strength (X-Y)172 MPa
+Elongation at Break (X-Y)10.1 %
+Flexural Strength (X-Y)254 MPa
+Flexural Modulus (X-Y)10202 MPa
+Izod Impact (Notched, X-Y)9.9 kJ/m²
+Thermal Properties
+HDT @ 0.45 MPa209 °C
+Glass Transition (Tg)65 °C
+Melting Temperature226 °C
+Physical Properties
+Density1.2 g/cm³
+Printing Properties
+Print Temp (Min)270 °C
+Print Temp (Max)290 °C
+Bed Temp (Min)50 °C
+Bed Temp (Max)70 °C
+Max Print Speed100 mm/s
+
