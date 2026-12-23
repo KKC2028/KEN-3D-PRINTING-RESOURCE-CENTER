@@ -17,3 +17,54 @@ Print Temp (Max)260 °C
 Bed Temp (Min)50 °C
 Bed Temp (Max)50 °C
 Max Print Speed70 mm/s
+
+
+OVERTURE EASY NYLON TECHNICAL DATA SHEET
+OVERTURE EASY Nylon is based on a copolymer of Nylon 6 and Nylon 6,6.
+This filament is a strong and tough thermoplastic polymer with heat resistance of up to 180˚C.
+Tested with 3D printed specimen of 100% infill
+All testing specimens were printed under the following conditions:
+nozzle temperature = 265 °C, printing speed = 45 mm/s, build plate temperature = 50 °C, infill = 100%
+All specimens were annealed at 80˚C for 7h and dried for 48h prior to testing
+All specimens were annealed at 80 °C for 30 min,
+and conditioned at 50% relative humidity and ambient temperature for 15 days prior to testing
+Physical Properties
+Property Testing method Typical value
+Density ISO 1183, GB/T 1033 1.12 (g/cm3 at 23˚C)
+Vicat Softening temperature* ISO 306 GB/T 1633 181.2 (˚C)
+Melt index 260 °C, 1.2 kg 13.0 (g/10 min)
+Melting temperature DSC, 10°C/min 187.7 (˚C)
+Mechanical Properties (Dry State)
+Property Testing method Typical value
+Young’s modulus (X-Y) ISO 527, GB/T 1040 2349 ± 182 (MPa)
+Tensile strength (X-Y) ISO 527, GB/T 1040 71.3 ± 2.1 (MPa)
+Tensile strength (Z) ISO 527, GB/T 1040 50.3 ± 1.4 (MPa)
+Elongation at break (X-Y) ISO 527, GB/T 1040 8.4 ± 0.9 (%)
+Bending modulus (X-Y) ISO 178, GB/T 9341 1598 ± 201 (MPa)
+Bending strength (X-Y) ISO 178, GB/T 9341 85.0 ± 2.7 (MPa)
+Charpy impact strength (X-Y) ISO 179, GB/T 1043 7.9 ± 2.6 (kJ/㎡)
+Mechanical Properties (Wet Status)
+Property Testing method Typical value
+Young’s modulus (X-Y) ISO 527, GB/T 1040 1162 ± 274 (MPa)
+Tensile strength (X-Y) ISO 527, GB/T 1040 26.3 ± 2.1 (MPa)
+Tensile strength (Z) ISO 527, GB/T 1040 14.4 ± 1.8 (MPa)
+Elongation at break (X-Y) ISO 527, GB/T 1040 245.3 ± 22.5 (%)
+Bending modulus (X-Y) ISO 178, GB/T 9341 769 ± 88 (MPa)
+Bending strength (X-Y) ISO 178, GB/T 9341 37.6 ± 8.1 (MPa)
+Charpy impact strength (X-Y) ISO 179, GB/T 1043 21.1 ± 2.7 (kJ/㎡)
+USA: www.overture3d.com CANADA: www.overture3d.ca Version 5.1 August 2024
+July. 2024 Version 5.1
+USA: www.overture3d.com Canada: www.overture3d.ca
+Based on 0.4 mm nozzle.
+Printing conditions may vary with different nozzle diameters
+Recommended Printing Conditions
+Nozzle temperature 245 - 260 (˚C)
+Build surface material PA film, PI film, Textured PEI
+Build surface treatment Applying PVP glue to the build surface
+Build plate temperature 50 (˚C)
+Cooling fan Turned off
+Printing speed 30-70 (mm/s)
+Raft separation distance 0.1-0.2 (mm)
+Retraction distance 3-6 (mm)
+Retraction speed 40-60 (mm/s)
+Threshold overhang angle 55 (˚)
