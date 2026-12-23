@@ -1,0 +1,40 @@
+
+Important Max 4 & Inslogic Notes
+
+• Stock bed skirt limit at 110–120°C. A user on Reddit noted that the stock flame-retardant plastic bed 
+alignment skirt on the Max 4 can soften during multi-day 120°C bed runs (100–110°C is safe for PC, PC-ABS, and PEEK).
+
+• Spool routing. Bypass the QIDI Box and feed Inslogic TPU 95A, WoodFill PLA, Galaxy PLA, Marble PLA, PA6-CF, PA6-GF25, 
+PA12-CF, and PEEK from the external spool holder so abrasive fillers and soft TPU do not jam or wear the PTFE tubes.
+
+Inslogic doesn't have widespread official slicer presets built into every slicer yet, so the best workflow is starting from a 
+Generic material profile (or a community profile) and tuning temps, flow, and drying for your specific spool.
+
+Starting Print Settings (Baseline)
+
+
+Filament	Nozzle Temp	Bed Temp	Notes / Starting Tweaks
+PLA Pro	195–221 °C	50–60 °C	~195–205 °C at slower speeds; up to ~220 °C for high-speed
+Matte PLA	205–245 °C	50–60 °C	
+High Speed PLA Pro	200–260 °C	50–60 °C	
+High Speed Marble PLA	190–260 °C	50–60 °C	
+Multicolor Silk PLA	205–235 °C	50–60 °C	
+WoodFill PLA	195–261 °C	50–60 °C	Use a hardened/abrasion-resistant nozzle
+PLA CF15	215–245 °C	45–65 °C	Use a hardened nozzle
+PETG Pro	230–270 °C	60–70 °C	Dry around 55 °C for ~4 h if stringy
+PETG CF10	215–245 °C	70–90 °C	Hardened nozzle; chamber/enclosure helps
+ABS FR V0	240–260 °C	80–100 °C	Enclosure + ventilation recommended
+ABS GF10	260–280 °C	90–100 °C	Hardened nozzle; users often trim max volumetric flow
+Nylon PA6/66	250–280 °C	30–50 °C	Dry thoroughly before printing
+PA6-CF / PA6-GF25	270–290 °C	50–70 °C	Hardened nozzle; dry well and watch chamber temps
+
+
+Quick Calibration Order for a Custom Profile
+
+1. Duplicate the closest Generic filament preset and rename it for the exact line/color.
+2. Dry hygroscopic spools (PETG, nylons, filled blends) first.
+3. Run temp tower → max volumetric flow → pressure advance/K-factor → retraction.
+To dial in a starting profile for your setup, share:
+• Printer & slicer (e.g., Bambu Studio, OrcaSlicer, Klipper)
+• Filament line (and nozzle size/material)
+• Issue you're seeing (stringing, warping, under-extrusion, or HueForge/TD matching)
