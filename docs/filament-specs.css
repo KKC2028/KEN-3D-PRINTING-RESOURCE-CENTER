@@ -1,0 +1,15 @@
+/* Specification display is separate from filament preset search. */
+.specs-section{scroll-margin-top:16px}
+.spec-list{display:grid;gap:8px;margin-top:18px}
+.spec-item{border:1px solid #c9d9e5;border-radius:8px;background:#fff;overflow:hidden}
+.spec-item summary{cursor:pointer;padding:12px 16px;font-weight:700;color:#184662;background:#edf4f9}
+.spec-item summary:focus-visible,.spec-tools button:focus-visible{outline:3px solid #e9a22b;outline-offset:-3px}
+.spec-item[open] summary{border-bottom:1px solid #c9d9e5}
+.spec-content{padding:14px 16px}
+.spec-content pre{margin:0;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;line-height:1.65}
+.spec-content p{margin:12px 0 0}
+.spec-tools label{display:block;font-weight:650;margin:8px 0}
+.spec-search-row{display:flex;gap:10px;flex-wrap:wrap}
+.spec-search-row input{flex:1;min-width:150px;max-width:650px;background:white;border:1px solid #7c97ad;border-radius:7px;padding:10px 12px;font:inherit}
+.spec-search-row button{font:inherit;cursor:pointer}
+#spec-count{font-size:.92rem;color:#40586d}
