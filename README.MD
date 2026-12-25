@@ -27,6 +27,7 @@ Our goal is to provide a centralized location for free downloadable resources, p
 |---|---|
 | 🖨️ QIDI MAX 4 | [Open Resource Library](./QIDI-MAX-4/) |
 | 🖨️ QIDI PLUS 5 | [Open Resource Library](./QIDI-PLUS-5/) |
+| 🔧 Mods, Upgrades & Fixes | [Open QIDI Help Center](https://kkc2028.github.io/KEN-3D-PRINTING-RESOURCE-CENTER/mods-fixes/index.html) |
 | 📚 General 3D Printing Guides | [Open Documentation](./General-3D-Printing-Guides/) |
 | 🛠️ Software and Utilities | [Open Software Library](./Software-and-Utilities/) |
 | 📥 Download Releases | [View Releases](../../releases) |
@@ -47,7 +48,6 @@ Our goal is to provide a centralized location for free downloadable resources, p
 | QIDI Technology | Q2 | Planned |
 | QIDI Technology | Q2C | Planned |
 | MakeBuddy | Smart 5 | Planned |
-| Bambu Lab | H2C | Planned |
 | Other Manufacturers | Future Expansion | Planned |
 
 ---
@@ -55,6 +55,8 @@ Our goal is to provide a centralized location for free downloadable resources, p
 ## 📂 QIDI MAX 4 Resource Library
 
 ### [➡️ OPEN QIDI MAX 4 LIBRARY](./QIDI-MAX-4/)
+
+[QIDI MAX 4 Mods, Upgrades & Fixes](https://kkc2028.github.io/KEN-3D-PRINTING-RESOURCE-CENTER/mods-fixes/max4/index.html)
 
 | Category | Access |
 |---|---|
@@ -74,6 +76,8 @@ Our goal is to provide a centralized location for free downloadable resources, p
 ## 📂 QIDI PLUS 5 Resource Library
 
 ### [➡️ OPEN QIDI PLUS 5 LIBRARY](./QIDI-PLUS-5/)
+
+[QIDI PLUS 5 Mods, Upgrades & Fixes](https://kkc2028.github.io/KEN-3D-PRINTING-RESOURCE-CENTER/mods-fixes/plus5/index.html)
 
 | Category | Access |
 |---|---|
