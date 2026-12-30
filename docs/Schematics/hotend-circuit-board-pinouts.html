@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="QIDI MAX 4 A-9(GD) V1.5 hotend circuit board pinouts: annotated toolhead photograph, heater and thermocouple connector, fans, sensors, load cell and 16-pin harness.">
+<title>Hotend Circuit Board Pinouts | QIDI MAX 4 | KEN 3D Printing Resource Center</title>
+<link rel="stylesheet" href="assets/schematics.css">
+<style>
+.pinout-photo .zoom{background:#fff}
+.pinout-photo .zoom img{aspect-ratio:auto;display:block;width:100%;height:auto;max-width:900px;margin:0 auto;object-fit:contain}
+.pinout-photo figcaption{align-items:flex-start;flex-wrap:wrap}
+.pinout-photo figcaption a{white-space:nowrap}
+.connector-face{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:330px;margin:12px auto;border:2px solid #456275;background:#eaf1f5;border-radius:12px 12px 5px 5px;padding:12px}
+.connector-face div{border:1px solid #92a9b6;border-radius:7px;background:white;text-align:center;padding:13px 7px;font-weight:700}
+.connector-face .heat{border-color:#c78e62;background:#fff1e4;color:#7b3c11}
+.connector-face .sense{border-color:#7dacc4;background:#eaf5fb;color:#174e72}
+.connector-face span{font-size:12px;display:block;font-weight:600}
+.latch-label{text-align:center;font-size:13px;font-weight:650;color:#536575;margin-top:0}
+.pinout-toc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.pinout-toc a{background:#fff;border:1px solid #dce5eb;border-radius:8px;padding:7px 12px;font-size:14px;text-decoration:none;font-weight:650}
+@media(max-width:620px){.pinout-toc a{padding:7px 10px}.pinout-photo figcaption a{white-space:normal}}
+</style>
+</head><body id="top">
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header"><div class="wrap header-row"><a class="brand" href="../index.html">KEN <span>3D PRINTING RESOURCE CENTER</span></a><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="../max4.html">QIDI MAX 4</a><span>/</span><a href="index.html">Schematics</a></nav></div></header>
+<div class="hero compact"><div class="wrap"><h1>Hotend Circuit Board Pinouts</h1><p>QIDI MAX 4 · A-9(GD) V1.5 toolhead PCB · Annotated pinout supplement 01</p></div></div>
+<main id="content" class="page-shell">
+<a class="nav-back" href="index.html">← All schematics</a>
+<nav class="pinout-toc" aria-label="Page sections"><a href="#photo">Annotated PCB</a><a href="#hotend">4-pin hotend</a><a href="#harness">16-pin harness</a><a href="#peripherals">Fans, sensors &amp; LED</a><a href="#quality">Load cell &amp; probe</a><a href="#notes">Verification notes</a></nav>
+<div class="note"><strong>Independent reference — owner annotation.</strong> This page transcribes the supplied V1.5 photograph. Signal names and MCU port assignments are documented as labeled, not newly verified continuity results or official QIDI pinouts. Use the linked detailed circuits for existing measurement evidence.</div>
+<section class="section" id="photo"><h2>Annotated A-9(GD) V1.5 circuit board</h2>
+<p>The original annotated photograph is preserved at its full supplied resolution (1664 × 2048). Select the image to enlarge it or open the original in a new tab.</p>
+<figure class="diagram pinout-photo">
+<a class="zoom" aria-label="Enlarge hotend circuit board pinouts" href="assets/hotend_v1-5.webp" target="_blank" rel="noopener"><img src="assets/hotend_v1-5.webp" width="1664" height="2048" alt="Owner-annotated QIDI MAX 4 A-9(GD) V1.5 toolhead PCB showing HE and TH four-pin hotend connector, main 16-pin harness, FAN1, FAN2, FAN3, DET0, DET1, LED and Quality load cell connectors."></a>
+<figcaption><span>Source: owner-supplied annotated photograph, hotend_v1-5.webp. Labels reproduced as supplied; this is not an official manufacturer schematic.</span><a href="assets/hotend_v1-5.webp" target="_blank" rel="noopener">Open full-size image ↗</a></figcaption>
+</figure></section>
+<section class="section" id="hotend"><h2>4-pin hotend connector (2 × 2)</h2>
+<p>The drawing in the lower right of the supplied photograph assigns two contacts to the heater and two to the temperature sensor. The photograph describes this connector as a Micro Molex connector; the exact manufacturer, series and part number have not been established.</p>
+<div class="two"><div class="subcard"><h3>Numbering as drawn</h3><div class="connector-face" aria-label="Connector drawing, top row 4 and 3, bottom row 2 and 1"><div class="heat">4 · HE+<span>Heater positive</span></div><div class="heat">3 · HE−<span>Heater return</span></div><div class="sense">2 · TH+<span>Thermocouple positive</span></div><div class="sense">1 · TH−<span>Thermocouple negative</span></div></div><p class="latch-label">Latch / locking feature below, as shown in the source drawing</p><p class="muted">This is a transcription of the drawing, not a verified mating-face or wire-side orientation. The opposing connector view can be mirrored.</p></div><div class="subcard"><h3>Separate electrical functions</h3><p><strong>HE: PB15</strong> is the annotated heater control association. HE+ and HE− belong to the heater circuit.</p><p><strong>TH: PA4</strong> is the annotated temperature interface association. TH+/TH− are the thermocouple contacts (T+/T− on the drawing). This does not mean the thermocouple wires connect directly to the MCU pin PA4.</p><p>See the <a href="heater-control.html">heater control</a> and <a href="temperature-sensor.html">temperature measurement</a> pages for detailed circuit context.</p></div></div>
+<div class="table-scroll"><table><thead><tr><th scope="col">Pin (as drawn)</th><th scope="col">Label</th><th scope="col">Function</th></tr></thead><tbody><tr><td>1</td><td><code>TH−</code></td><td>Thermocouple negative</td></tr><tr><td>2</td><td><code>TH+</code></td><td>Thermocouple positive</td></tr><tr><td>3</td><td><code>HE−</code></td><td>Heater return; not necessarily permanent GND</td></tr><tr><td>4</td><td><code>HE+</code></td><td>Heater supply positive</td></tr></tbody></table></div>
+</section>
+<section class="section" id="harness"><h2>Main 16-pin toolhead connector</h2>
+<p>The annotated group assignments below are reproduced from the photograph. The board silkscreen shows VIN, GND, RX and TX; the prior board investigation identified a nominal 24 V system. Individual group continuity, connector keying and signal levels must not be inferred from the photograph alone.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Pin group</th><th scope="col">Label</th><th scope="col">MCU association as labeled</th><th scope="col">Function</th></tr></thead><tbody><tr><td>1–6</td><td><code>VIN</code></td><td>—</td><td>Power input group</td></tr><tr><td>7–12</td><td><code>GND</code></td><td>—</td><td>Ground/return group</td></tr><tr><td>13–14</td><td><code>RX</code></td><td><code>PB7</code></td><td>Receive signal as labeled</td></tr><tr><td>15–16</td><td><code>TX</code></td><td><code>PB6</code></td><td>Transmit signal as labeled</td></tr></tbody></table></div>
+<p class="muted">RX/TX are the toolhead serial labels. This pinout does not establish that the toolhead bus is RS-485 or determine its electrical signaling standard. See <a href="controller-communication.html">Controller and communication</a>.</p></section>
+<section class="section" id="peripherals"><h2>Fans, filament detection and lighting</h2>
+<p>Connector names and port associations are transcribed from the annotated photograph. Lists reproduce the label order, not a verified pin-number sequence.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Connector / reference</th><th scope="col">Signals shown</th><th scope="col">MCU association</th><th scope="col">Purpose / note</th></tr></thead><tbody><tr><td><code>FAN1</code></td><td>FAN1+, FAN1−</td><td><code>PB5</code></td><td>Fan output labels; the image does not establish every position in the housing.</td></tr><tr><td><code>FAN2</code> (blue)</td><td>FAN2+, FAN2−; Fan2 VIN and GND arrows</td><td><code>PB10</code></td><td>Fan output. The black arrow is labeled GND in the image; whether FAN2− is a switched return or permanent GND is not established.</td></tr><tr><td><code>FAN3</code> (DB5015)</td><td>PWM, FG, VIN, GND</td><td><code>PA8</code> (PWM), <code>PA9</code> (FG)</td><td>Fan speed control and feedback labels; exact supply rating and PWM/FG levels are not established.</td></tr><tr><td><code>MT-DET1</code></td><td>5V, GND, SIG</td><td><code>PA0</code></td><td>Filament detection input as labeled.</td></tr><tr><td><code>MT-DET</code> / DET0</td><td>5V, GND, SIG</td><td><code>PA1</code></td><td>Second filament detection input as labeled.</td></tr><tr><td><code>LED</code> (yellow)</td><td>LED+, LED−</td><td><code>PA11</code></td><td>Lighting output; LED current and supply voltage are not established.</td></tr></tbody></table></div>
+<p>Related details: <a href="fans-lighting.html">Fans and lighting</a> · <a href="filament-detection.html">Filament detection</a>.</p></section>
+<section class="section" id="quality"><h2>Quality / load-cell connector and probe</h2>
+<p>The photograph labels the four-wire connector <strong>Quality</strong> and associates it with a CS1237 ADC. The input polarity and supply labels below are recorded exactly as annotated. Actual excitation wiring and sensor pin numbering remain unverified.</p>
+<div class="table-scroll"><table><thead><tr><th scope="col">Interface</th><th scope="col">Labels or MCU ports as shown</th><th scope="col">Interpretation</th></tr></thead><tbody><tr><td>Quality (4-wire)</td><td><code>5V</code>, <code>INA−</code>, <code>INA+</code>, <code>GND</code></td><td>Supply and differential sensor input labels.</td></tr><tr><td>CS1237</td><td><code>PD_SCK: PB3</code>, <code>PD_OUT: PB4</code></td><td>ADC clock and data-output assignments as annotated.</td></tr><tr><td>PROBE</td><td><code>PA2</code> — <code>0 Ω</code> — <code>PA3</code></td><td>Zero-ohm link shown in the annotation; connection and firmware function are not newly verified.</td></tr></tbody></table></div>
+<p>See <a href="load-cell.html">Integrated hotend load cell</a> and <a href="accelerometer-probe.html">Accelerometer and probe</a> for circuit-level notes.</p></section>
+<section class="section" id="notes"><h2>Documentation and verification notes</h2>
+<ul>
+<li><strong>Source:</strong> Ken’s supplied annotated photograph, with A-9(GD) V1.5 silkscreen visible. Original image content is unchanged.</li>
+<li><strong>Evidence status:</strong> The tables transcribe the source labels; they do not certify the actual wiring, contact rating, or safety of replacement connectors.</li>
+<li><strong>Unidentified connections:</strong> the upper-left motor connector and six-pad header have no signal assignment in the supplied annotation. No pinout has been invented for them.</li>
+<li><strong>Revision scope:</strong> V1.5 only; do not assume the same assignments apply to other toolhead boards or QIDI PLUS 5.</li>
+</ul>
+<div class="note"><strong>Safety:</strong> The heater and sensor share one connector housing but are electrically different circuits. Disconnect printer power before handling the board, allow the hotend to cool, and do not use an unverified pinout to energize or rewire the heater. A damaged or overheated heater connector requires manufacturer-approved replacement or qualified service.</div>
+<p>For earlier photographs, measurements and status descriptions, visit <a href="pcb-reference.html">PCB photographs and connector map</a> and <a href="references.html">References and revision history</a>.</p></section>
+<div class="related"><strong>Related circuits:</strong> <a href="board-overview.html">Board overview</a> · <a href="heater-control.html">Heater control</a> · <a href="temperature-sensor.html">Thermocouple</a> · <a href="controller-communication.html">Main harness</a> · <a href="load-cell.html">Load cell</a></div>
+<nav class="page-nav" aria-label="Circuit navigation"><a href="index.html">← All schematics</a><a href="../max4.html">MAX 4 resource center</a><a href="pcb-reference.html">PCB photographs →</a></nav>
+</main><footer class="foot"><div class="wrap foot-row"><span>KEN 3D Printing Resource Center · QIDI MAX 4 · Pinout supplement 01</span><a href="#top">Back to top ↑</a></div></footer>
+<dialog id="diagram-dialog" aria-label="Enlarged pinout image"><div class="dialog-bar"><strong id="diagram-title">Pinout image</strong><button type="button" id="zoom-out" aria-label="Zoom out">−</button><button type="button" id="zoom-in" aria-label="Zoom in">+</button><button type="button" id="zoom-reset">Fit</button><button type="button" id="zoom-close">Close</button></div><div class="zoom-area"><img id="enlarged" alt=""></div></dialog><script src="assets/diagram-viewer.js" defer></script>
+</body></html>
