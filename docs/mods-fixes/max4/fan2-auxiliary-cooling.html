@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Experimental FAN2 auxiliary toolhead cooling | QIDI MAX 4 | KEN</title>
+<meta name="description" content="Experimental research proposal for QIDI MAX 4 A-9(GD) V1.5 FAN2 and Klipper activation. Not validated, not ready to install; use at your own risk.">
+<link rel="canonical" href="https://kkc2028.github.io/KEN-3D-PRINTING-RESOURCE-CENTER/mods-fixes/max4/fan2-auxiliary-cooling.html">
+<link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../help.css">
+<style>
+.experimental-alert {background:#fff2de;color:#403016;border:2px solid #bc7b26;border-left:7px solid #bc7b26;padding:1.15rem 1.35rem;border-radius:9px;margin:1.25rem 0}
+.experimental-alert h2{color:#77460c;margin:0 0 .4rem;font-size:1.25rem}
+.experimental-alert p{margin:.55rem 0}
+.mod-sections{display:grid;gap:1rem}
+.mod-sections .panel h2{margin-top:0}
+.mod-table{width:100%;border-collapse:collapse;min-width:420px}
+.mod-table th,.mod-table td{padding:.7rem .8rem;text-align:left;border-bottom:1px solid #ced7e1;vertical-align:top}
+.mod-table th{background:#e9f1f6;color:#153047}
+.mod-scroll{overflow-x:auto}
+.mod-status{font-weight:700;color:#875016}
+.mod-code{white-space:pre-wrap;overflow-wrap:anywhere;background:#152b3e;color:#f0f7fa;padding:1rem;border-radius:7px;font-family:Consolas,monospace}
+.mod-evidence{font-size:.92rem}
+.mod-pipeline{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;padding:.7rem 0}
+.mod-pipeline span:not(.connector-arrow){padding:.65rem .85rem;border-radius:7px;border:1px solid #d2dbe2;background:#eef5f9;color:#153047;font-weight:700}
+.mod-pipeline .unverified{border:1px dashed #b57929!important;background:#fff2de!important;color:#77460c!important}
+.mod-pipeline .connector-arrow{color:#506d80;font-weight:700}
+</style>
+</head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap nav"><a class="logo" href="../../index.html"><span class="mark">K</span><span>KEN<span class="brandline">3D Printing Resource Center</span></span></a><nav aria-label="Main navigation"><a href="../../index.html">All printers</a><a href="../../max4.html">MAX 4</a><a href="../../plus5.html">PLUS 5</a><a class="help-active" href="../index.html">Mods, Upgrades &amp; Fixes</a><a href="https://github.com/KKC2028/KEN-3D-PRINTING-RESOURCE-CENTER">GitHub</a></nav></div></header>
+<main id="main" class="wrap">
+<p class="crumb"><a href="../../index.html">All printers</a> / <a href="../index.html">Mods, Upgrades &amp; Fixes</a> / <a href="index.html">QIDI MAX 4</a> / FAN2</p>
+<section class="hero"><p class="kicker">MAX4-MOD-004 · Experimental research proposal · Rev 0.1</p><h1>FAN2 auxiliary toolhead cooling</h1><p class="lead">Investigating whether the unused blue FAN2 connector on the MAX 4 A-9(GD) V1.5 toolhead board can support an independently controlled supplemental cooling fan through Klipper.</p><div class="buttons"><a class="secondary" href="index.html">All MAX 4 guides</a><a class="secondary" href="../../Schematics/index.html">Electrical schematics</a><a class="secondary" href="../../Schematics/fans-lighting.html">Fans and lighting schematic</a></div></section>
+<aside class="experimental-alert" aria-label="Experimental risk disclosure">
+<h2>EXPERIMENTAL — USE AT YOUR OWN RISK</h2>
+<p><strong>This is an independent, untested research proposal, not a released or validated modification.</strong> It is not an official QIDI upgrade and is not endorsed by QIDI Technology. Compatibility has not been established. No operational configuration, firmware image or installer is provided.</p>
+<p>Incorrect pin assignments, electrical connections, excessive fan load or changes to thermal management can cause printer malfunction, overheating, hardware damage, injury, or fire. Modifications may affect warranty or manufacturer support. Do not energize or modify a printer based solely on this proposal.</p>
+<p>Keep all existing heater protection, thermal shutdowns, and hotend-fan monitoring active. Confirm the exact board revision, circuit ratings and actual printer configuration before any physical work. Use manufacturer-approved parts and qualified service when needed. Never perform electrical work with printer power connected, and do not leave experimental testing unattended.</p>
+<p><strong>Publication status: research only. Hardware validation and firmware conflict checks are pending.</strong></p>
+</aside>
+<div class="mod-sections">
+<section class="panel"><h2>1. Project objective</h2><p>Evaluate FAN2 as a possible supplemental toolhead electronics or heatsink cooling output while retaining the original hotend fan and its thermal protection. The desired future feature is independent fan control in Fluidd/Klipper, potentially with supervised manual and automatic operating modes. No improvement in print quality, temperature, or safety has yet been demonstrated.</p>
+<div class="mod-pipeline" aria-label="Proposed control flow"><span>Fluidd / Klipper</span><span class="connector-arrow" aria-hidden="true">→</span><span>Toolhead MCU</span><span class="connector-arrow" aria-hidden="true">→</span><span class="unverified">FAN2 driver?</span><span class="connector-arrow" aria-hidden="true">→</span><span class="unverified">Auxiliary fan?</span></div>
+<p class="note">Conceptual signal flow only. The output circuit and load capability are not verified.</p></section>
+<section class="panel"><h2>2. Board and pinout evidence</h2>
+<div class="mod-scroll"><table class="mod-table"><thead><tr><th scope="col">Item</th><th scope="col">Current information</th><th scope="col">Status</th></tr></thead><tbody>
+<tr><td>Printer / PCB</td><td>QIDI MAX 4 — A-9(GD) V1.5</td><td>Owner photograph</td></tr>
+<tr><td>Connector</td><td>Blue two-contact FAN2 housing, marked FAN2+/FAN2− in the annotation</td><td>Photographic reference</td></tr>
+<tr><td>Candidate toolhead port</td><td><code>THR:PB10</code></td><td class="mod-status">Reference assignment, not validated for this use</td></tr>
+<tr><td>Connector supply</td><td>24 V system; actual FAN2 voltage, polarity, switching topology and available power unknown</td><td class="mod-status">Verification required</td></tr>
+<tr><td>Driver limits</td><td>Maximum continuous current, startup current, supported fan type, PWM behavior and shutdown state unknown</td><td class="mod-status">Verification required</td></tr>
+<tr><td>Firmware ownership</td><td>Existing heater-fan, generic fan and macro definitions must be reviewed</td><td class="mod-status">Printer configuration required</td></tr>
+</tbody></table></div>
+<p>Community Valve Oil documentation reports that some MAX 4 configurations use <code>THR:PB10</code> as an alternative hotend fan pin to <code>THR:PA15</code>. This is evidence that PB10 is a relevant candidate, <strong>not</strong> proof of an unused independent output on every V1.5 board.</p>
+<p>In that project's example configuration, unqualified <code>PB10</code> is assigned to the heated bed on the primary controller. It must not be confused with <code>THR:PB10</code>, a toolhead pin. Do not move an existing heater or fan assignment, bypass a fan fault, or use duplicate-pin overrides to make the new fan work.</p>
+<ul class="mod-evidence"><li><a href="https://github.com/thelegendtubaguy/Valve-Oil/blob/main/docs/tools.md">Valve Oil — MAX 4 fan settings (community reference)</a></li><li><a href="https://github.com/thelegendtubaguy/Valve-Oil/blob/main/config/printer.cfg">Valve Oil — example printer configuration (community reference)</a></li><li><a href="../../Schematics/fans-lighting.html">KEN — A-9(GD) fans and lighting documentation</a></li></ul></section>
+<section class="panel"><h2>3. Proposed Klipper integration</h2><p>If independent control becomes established, the planned implementation is a separate generic fan object, not a replacement of the factory hotend fan. Klipper supports manually controlled fan objects through <code>fan_generic</code>. A companion Fluidd control could be considered later.</p>
+<p>The following is a <strong>documentation-only, intentionally inactive sketch</strong>. It contains no usable pin assignment, and must not be copied into the printer:</p>
+<pre class="mod-code" aria-label="Inactive example"># EXPERIMENTAL - DOCUMENTATION ONLY
+# [fan_generic ken_toolhead_aux]
+# pin: &lt;verified free toolhead pin&gt;
+# Other settings require validation.
+# Never replace or disable the stock hotend fan.</pre>
+<p>Potential future modes: independent speed command, print-only supplemental cooling, monitored cooldown, and temperature-based control. Any automation must be evaluated for its effect on sensors, heater control, airflow and shutdown behavior. A working command in upstream Klipper does not guarantee compatibility with QIDI's customized firmware.</p>
+<p><a href="https://www.klipper3d.org/Config_Reference.html#fan_generic">Klipper official configuration reference — fan_generic</a> · <a href="https://www.klipper3d.org/G-Codes.html#fan_generic">Klipper official G-code documentation</a></p></section>
+<section class="panel"><h2>4. Validation gates before a release</h2>
+<ol>
+<li><strong>Configuration review:</strong> collect the current printer configuration backup and all included files, including MCU identifiers. Identify actual fan pin ownership, safety checks and firmware version. Review both the named toolhead MCU and main controller.</li>
+<li><strong>Hardware review:</strong> establish the driver topology, verified connector pinout and electrical ratings, fan startup current, harness capacity and physical clearance using the correct board revision.</li>
+<li><strong>Independent control:</strong> establish that the extra output does not share the existing hotend fan or interfere with the heater, thermocouple, probe or other essential functions.</li>
+<li><strong>Safety validation:</strong> qualified, supervised cold testing and subsequent controlled functional and thermal verification, keeping all original protections intact. Assess the extra fan's effect on nozzle temperature stability and cooling.</li>
+<li><strong>Rollback:</strong> retain a known-good complete configuration backup; confirm manufacturer-supported recovery options and restoration before changing any settings.</li>
+</ol>
+<p class="note">No gate has been certified as complete. No live pin commands, installation procedure or flash image are being released.</p></section>
+<section class="panel"><h2>5. Release and recovery status</h2><div class="mod-scroll"><table class="mod-table"><thead><tr><th scope="col">Milestone</th><th scope="col">Status</th></tr></thead><tbody><tr><td>Documented candidate FAN2</td><td>Owner annotation and community references</td></tr><tr><td>Actual configuration conflict review</td><td class="mod-status">Pending</td></tr><tr><td>Electrical / thermal limits</td><td class="mod-status">Pending</td></tr><tr><td>Functional prototype</td><td class="mod-status">Not tested</td></tr><tr><td>Installer or operational configuration</td><td class="mod-status">Not released</td></tr></tbody></table></div><p>If a future test produces unexpected heat, odors, electrical instability, fan errors or unsafe behavior, stop testing, shut the printer down safely and seek qualified help. A configuration backup is not a guarantee against physical damage. This proposal does not modify the printer.</p></section>
+</div>
+<p class="panel"><strong>Experimental — use at your own risk.</strong> Educational information only. KEN 3D Printing Resource Center is independent. Do not treat community documentation as manufacturer certification or permission to bypass safety systems.</p>
+<p><a class="secondary" href="index.html">← Return to MAX 4 Mods, Upgrades &amp; Fixes</a></p>
+</main>
+<footer><div class="wrap">Independent community project maintained by Ken (KKC2028). Not affiliated with, sponsored by, or endorsed by QIDI Technology. <a href="https://github.com/KKC2028/KEN-3D-PRINTING-RESOURCE-CENTER/issues">Report an issue</a>.</div></footer>
+</body></html>
