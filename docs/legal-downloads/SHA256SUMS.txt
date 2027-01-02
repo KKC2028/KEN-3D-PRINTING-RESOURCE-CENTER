@@ -1,0 +1,4 @@
+2e5c277fb3b68569c9e08d42cb1a3ce3b886a2c73a8475f3f2192124ce676038  KEN-QIDI-MAX4-Profile-Installer-v1.0.3-Legal-Docs.zip
+43eb1e338b20595c221092467bee9ca54e3ec2a66014cb9419da402f67efca60  KEN-QIDI-PLUS5-Profile-Installer-v1.0.3-Legal-Docs.zip
+e4b2bc4bd5e00175ae5b4cb727f186d433b28a6e326781c4624ee78d6a859e7c  KEN-QIDI-PLUS4-Filament-Installer-v1.1.1-Legal-Docs.zip
+4b13f0fe7efc6d58fcb6020bac1680c6f3b64088ad3152d39e650b54d370ce90  KEN-QIDI-XMAX3-Filament-Installer-v1.0.0-Legal-Docs.zip

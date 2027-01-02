@@ -33,3 +33,10 @@ To the fullest extent permitted by applicable law, resources are provided AS IS 
 KEN 3D Printing Resource Center is an independent community project, not affiliated with or endorsed by QIDI or filament manufacturers. Product names identify compatibility; third-party materials retain their respective licenses. Report suspected errors, unsafe settings or security concerns through the repository's issue page without publishing sensitive files or personal information.
 
 Report an issue: https://github.com/KKC2028/KEN-3D-PRINTING-RESOURCE-CENTER/issues
+### Filament loading, unloading and installation
+
+Installing a slicer preset is not the same as physically loading filament. Always monitor the printer when loading or unloading filament. Independently verify temperature, feed and material settings for your exact machine. Stop if feeding, extrusion or heating is abnormal. Use the manufacturer's approved procedures; never bypass protection. Do not proceed if uncertain.
+
+The software and profile collections are provided free of charge. They are offered as-is, without warranties or guarantees to the fullest extent permitted by applicable law. The maintainer and contributors disclaim liability to the extent permitted by law, including for clogged nozzles, failed prints, hardware or property damage, personal injury and lost data arising from use or reliance. Nothing excludes rights or liability that cannot lawfully be excluded or limited.
+
+See [LICENSE.md](LICENSE.md) for permissions applying to original KEN contributions, and [SAFETY.md](SAFETY.md), [PRIVACY.md](PRIVACY.md) and [THIRD-PARTY-NOTICES.md](THIRD-PARTY-NOTICES.md). These recommendations do not modify license permissions.
