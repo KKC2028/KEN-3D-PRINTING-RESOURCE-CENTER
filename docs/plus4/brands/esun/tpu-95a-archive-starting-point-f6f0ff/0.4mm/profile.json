@@ -1,0 +1,36 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "eSUN TPU-95A Archive Starting Point @Qidi X-Plus 4 0.4 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle",
+    "name": "eSUN TPU-95A Archive Starting Point @Qidi X-Plus 4 0.4 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "35"
+    ],
+    "hot_plate_temp": [
+        "45"
+    ],
+    "nozzle_temperature": [
+        "220"
+    ],
+    "filament_max_volumetric_speed": [
+        "4"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "220"
+    ],
+    "textured_plate_temp": [
+        "35"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "45"
+    ]
+}
