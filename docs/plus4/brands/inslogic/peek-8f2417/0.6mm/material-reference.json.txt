@@ -1,0 +1,55 @@
+{
+    "type": "filament",
+    "name": "Inslogic PEEK @Qidi X-Max 4 0.6 nozzle",
+    "inherits": "Generic PC @Qidi X-Max 4 0.6 nozzle",
+    "from": "User",
+    "instantiation": "true",
+    "filament_type": [
+        "PEEK"
+    ],
+    "filament_vendor": [
+        "Inslogic"
+    ],
+    "nozzle_temperature": [
+        "370"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "370"
+    ],
+    "hot_plate_temp": [
+        "110"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "110"
+    ],
+    "chamber_temperature": [
+        "65"
+    ],
+    "activate_chamber_temp_control": [
+        "1"
+    ],
+    "filament_flow_ratio": [
+        "0.96"
+    ],
+    "filament_max_volumetric_speed": [
+        "8"
+    ],
+    "filament_retraction_length": [
+        "0.5"
+    ],
+    "filament_retraction_speed": [
+        "25"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "fan_max_speed": [
+        "10"
+    ],
+    "close_fan_the_first_x_layers": [
+        "5"
+    ],
+    "compatible_printers": [
+        "Qidi X-Max 4 0.6 nozzle"
+    ]
+}
