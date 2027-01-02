@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "Flashforge PC @Qidi X-Plus 4 0.2 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PC @Qidi X-Plus 4 0.2 nozzle",
+    "name": "Flashforge PC @Qidi X-Plus 4 0.2 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "110"
+    ],
+    "filament_flow_ratio": [
+        "0.96"
+    ],
+    "hot_plate_temp": [
+        "105"
+    ],
+    "filament_type": [
+        "PC"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "nozzle_temperature": [
+        "265"
+    ],
+    "filament_max_volumetric_speed": [
+        "1"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "270"
+    ],
+    "textured_plate_temp": [
+        "105"
+    ],
+    "filament_vendor": [
+        "Flashforge"
+    ],
+    "close_fan_the_first_x_layers": [
+        "5"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "110"
+    ],
+    "fan_max_speed": [
+        "10"
+    ]
+}

@@ -1,0 +1,55 @@
+{
+    "type": "filament",
+    "name": "Flashforge PC @Qidi X-Max 4 0.4 nozzle",
+    "inherits": "Generic PC @Qidi X-Max 4 0.4 nozzle",
+    "from": "User",
+    "instantiation": "true",
+    "filament_type": [
+        "PC"
+    ],
+    "filament_vendor": [
+        "Flashforge"
+    ],
+    "nozzle_temperature": [
+        "275"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "280"
+    ],
+    "hot_plate_temp": [
+        "105"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "110"
+    ],
+    "chamber_temperature": [
+        "65"
+    ],
+    "activate_chamber_temp_control": [
+        "1"
+    ],
+    "filament_flow_ratio": [
+        "0.96"
+    ],
+    "filament_max_volumetric_speed": [
+        "14"
+    ],
+    "filament_retraction_length": [
+        "0.5"
+    ],
+    "filament_retraction_speed": [
+        "30"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "fan_max_speed": [
+        "15"
+    ],
+    "close_fan_the_first_x_layers": [
+        "5"
+    ],
+    "compatible_printers": [
+        "Qidi X-Max 4 0.4 nozzle"
+    ]
+}

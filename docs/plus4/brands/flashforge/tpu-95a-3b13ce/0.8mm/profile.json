@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "Flashforge TPU 95A @Qidi X-Plus 4 0.8 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle",
+    "name": "Flashforge TPU 95A @Qidi X-Plus 4 0.8 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "35"
+    ],
+    "filament_flow_ratio": [
+        "1.0"
+    ],
+    "hot_plate_temp": [
+        "50"
+    ],
+    "filament_type": [
+        "TPU"
+    ],
+    "fan_min_speed": [
+        "65"
+    ],
+    "nozzle_temperature": [
+        "235"
+    ],
+    "filament_max_volumetric_speed": [
+        "4"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "240"
+    ],
+    "textured_plate_temp": [
+        "35"
+    ],
+    "filament_vendor": [
+        "Flashforge"
+    ],
+    "close_fan_the_first_x_layers": [
+        "2"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "50"
+    ],
+    "fan_max_speed": [
+        "100"
+    ]
+}
