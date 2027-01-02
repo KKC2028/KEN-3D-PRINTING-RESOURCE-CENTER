@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "CC3D Matte PLA @Qidi X-Plus 4 0.6 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA @Qidi X-Plus 4 0.6 nozzle",
+    "name": "CC3D Matte PLA @Qidi X-Plus 4 0.6 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
+    "filament_flow_ratio": [
+        "0.97"
+    ],
+    "hot_plate_temp": [
+        "55"
+    ],
+    "filament_type": [
+        "PLA"
+    ],
+    "fan_min_speed": [
+        "90"
+    ],
+    "nozzle_temperature": [
+        "220"
+    ],
+    "filament_max_volumetric_speed": [
+        "14"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "225"
+    ],
+    "textured_plate_temp": [
+        "55"
+    ],
+    "filament_vendor": [
+        "CC3D"
+    ],
+    "close_fan_the_first_x_layers": [
+        "1"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "fan_max_speed": [
+        "100"
+    ]
+}
