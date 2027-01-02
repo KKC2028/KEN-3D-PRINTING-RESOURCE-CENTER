@@ -1,0 +1,55 @@
+{
+    "type": "filament",
+    "name": "Overture PETG @Qidi X-Max 4 0.8 nozzle",
+    "inherits": "QIDI PETG Basic @Qidi X-Max 4 0.8 nozzle",
+    "from": "User",
+    "instantiation": "true",
+    "filament_type": [
+        "PETG"
+    ],
+    "filament_vendor": [
+        "Overture"
+    ],
+    "nozzle_temperature": [
+        "255"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "hot_plate_temp": [
+        "80"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "85"
+    ],
+    "chamber_temperature": [
+        "0"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_max_volumetric_speed": [
+        "22"
+    ],
+    "filament_retraction_length": [
+        "0.9"
+    ],
+    "filament_retraction_speed": [
+        "35"
+    ],
+    "fan_min_speed": [
+        "30"
+    ],
+    "fan_max_speed": [
+        "60"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "activate_chamber_temp_control": [
+        "0"
+    ],
+    "compatible_printers": [
+        "Qidi X-Max 4 0.8 nozzle"
+    ]
+}
