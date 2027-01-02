@@ -1,0 +1,55 @@
+{
+    "type": "filament",
+    "name": "eSUN ePLA-CF / ePETG-CF / eABS-CF @Qidi X-Max 4 0.4 nozzle",
+    "inherits": "QIDI PETG-CF @Qidi X-Max 4 0.4 nozzle",
+    "from": "User",
+    "instantiation": "true",
+    "filament_type": [
+        "PETG-CF"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "nozzle_temperature": [
+        "255"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "hot_plate_temp": [
+        "80"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "85"
+    ],
+    "chamber_temperature": [
+        "0"
+    ],
+    "activate_chamber_temp_control": [
+        "0"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_max_volumetric_speed": [
+        "13"
+    ],
+    "filament_retraction_length": [
+        "0.4"
+    ],
+    "filament_retraction_speed": [
+        "30"
+    ],
+    "fan_min_speed": [
+        "15"
+    ],
+    "fan_max_speed": [
+        "40"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "compatible_printers": [
+        "Qidi X-Max 4 0.4 nozzle"
+    ]
+}

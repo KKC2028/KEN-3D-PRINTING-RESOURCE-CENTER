@@ -1,0 +1,39 @@
+{
+    "fan_max_speed": [
+        "30"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "1.02"
+    ],
+    "filament_max_volumetric_speed": [
+        "17"
+    ],
+    "filament_settings_id": [
+        "KEN eSUN ABS+ Archive Starting Point @Qidi X-Max 4 0.4 nozzle"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "100"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "100"
+    ],
+    "inherits": "Generic ABS @Qidi X-Max 4 0.4 nozzle",
+    "name": "KEN eSUN ABS+ Archive Starting Point @Qidi X-Max 4 0.4 nozzle",
+    "nozzle_temperature": [
+        "260"
+    ],
+    "textured_plate_temp": [
+        "100"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "100"
+    ],
+    "version": "2.7.2.73"
+}
