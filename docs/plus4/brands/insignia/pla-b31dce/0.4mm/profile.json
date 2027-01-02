@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "Insignia PLA+ @Qidi X-Plus 4 0.4 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA+ @Qidi X-Plus 4 0.4 nozzle",
+    "name": "Insignia PLA+ @Qidi X-Plus 4 0.4 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
+    "filament_flow_ratio": [
+        "0.98"
+    ],
+    "hot_plate_temp": [
+        "60"
+    ],
+    "filament_type": [
+        "PLA"
+    ],
+    "fan_min_speed": [
+        "75"
+    ],
+    "nozzle_temperature": [
+        "220"
+    ],
+    "filament_max_volumetric_speed": [
+        "12"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "225"
+    ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "filament_vendor": [
+        "Insignia"
+    ],
+    "close_fan_the_first_x_layers": [
+        "1"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "fan_max_speed": [
+        "100"
+    ]
+}
