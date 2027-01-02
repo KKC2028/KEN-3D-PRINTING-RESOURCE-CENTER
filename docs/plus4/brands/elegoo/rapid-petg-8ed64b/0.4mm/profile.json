@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "ELEGOO Rapid PETG @Qidi X-Plus 4 0.4 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PETG @Qidi X-Plus 4 0.4 nozzle",
+    "name": "ELEGOO Rapid PETG @Qidi X-Plus 4 0.4 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "75"
+    ],
+    "filament_flow_ratio": [
+        "0.98"
+    ],
+    "hot_plate_temp": [
+        "70"
+    ],
+    "filament_type": [
+        "PETG"
+    ],
+    "fan_min_speed": [
+        "25"
+    ],
+    "nozzle_temperature": [
+        "255"
+    ],
+    "filament_max_volumetric_speed": [
+        "12"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "textured_plate_temp": [
+        "70"
+    ],
+    "filament_vendor": [
+        "ELEGOO"
+    ],
+    "close_fan_the_first_x_layers": [
+        "3"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "75"
+    ],
+    "fan_max_speed": [
+        "60"
+    ]
+}

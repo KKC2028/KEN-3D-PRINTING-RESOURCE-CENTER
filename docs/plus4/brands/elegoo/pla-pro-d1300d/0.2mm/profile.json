@@ -1,0 +1,51 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "ELEGOO PLA Pro @Qidi X-Plus 4 0.2 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA @Qidi X-Plus 4 0.2 nozzle",
+    "name": "ELEGOO PLA Pro @Qidi X-Plus 4 0.2 nozzle",
+    "version": "2.7.2.73",
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ],
+    "filament_flow_ratio": [
+        "0.98"
+    ],
+    "hot_plate_temp": [
+        "60"
+    ],
+    "filament_type": [
+        "PLA"
+    ],
+    "fan_min_speed": [
+        "60"
+    ],
+    "nozzle_temperature": [
+        "210"
+    ],
+    "filament_max_volumetric_speed": [
+        "2"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "215"
+    ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "filament_vendor": [
+        "ELEGOO"
+    ],
+    "close_fan_the_first_x_layers": [
+        "2"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "fan_max_speed": [
+        "85"
+    ]
+}
