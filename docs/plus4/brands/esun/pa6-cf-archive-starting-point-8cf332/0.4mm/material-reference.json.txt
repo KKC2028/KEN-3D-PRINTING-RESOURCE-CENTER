@@ -1,0 +1,36 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_settings_id": [
+        "KEN eSUN PA6-CF Archive Starting Point @Qidi X-Max 4 0.4 nozzle"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "90"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "90"
+    ],
+    "inherits": "QIDI PA6-CF @Qidi X-Max 4 0.4 nozzle",
+    "name": "KEN eSUN PA6-CF Archive Starting Point @Qidi X-Max 4 0.4 nozzle",
+    "nozzle_temperature": [
+        "280"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "280"
+    ],
+    "textured_plate_temp": [
+        "90"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "90"
+    ],
+    "version": "2.7.2.73"
+}
