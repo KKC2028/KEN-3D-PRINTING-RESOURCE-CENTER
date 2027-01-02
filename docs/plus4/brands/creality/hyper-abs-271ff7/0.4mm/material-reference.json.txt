@@ -1,0 +1,55 @@
+{
+    "type": "filament",
+    "name": "Creality Hyper ABS @Qidi X-Max 4 0.4 nozzle",
+    "inherits": "Generic ABS @Qidi X-Max 4 0.4 nozzle",
+    "from": "User",
+    "instantiation": "true",
+    "filament_type": [
+        "ABS"
+    ],
+    "filament_vendor": [
+        "Creality"
+    ],
+    "nozzle_temperature": [
+        "260"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "265"
+    ],
+    "hot_plate_temp": [
+        "95"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "100"
+    ],
+    "chamber_temperature": [
+        "55"
+    ],
+    "activate_chamber_temp_control": [
+        "1"
+    ],
+    "filament_flow_ratio": [
+        "0.95"
+    ],
+    "filament_max_volumetric_speed": [
+        "22"
+    ],
+    "filament_retraction_length": [
+        "0.5"
+    ],
+    "filament_retraction_speed": [
+        "35"
+    ],
+    "fan_min_speed": [
+        "0"
+    ],
+    "fan_max_speed": [
+        "20"
+    ],
+    "close_fan_the_first_x_layers": [
+        "4"
+    ],
+    "compatible_printers": [
+        "Qidi X-Max 4 0.4 nozzle"
+    ]
+}
