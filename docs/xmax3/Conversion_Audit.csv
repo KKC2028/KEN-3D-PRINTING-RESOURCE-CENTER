@@ -1,0 +1,988 @@
+﻿brand,model,nozzle,status,native_parent,adjustments
+AMOLEN,Glow / Glitter / Bronze PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Glow / Glitter / Bronze PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Glow / Glitter / Bronze PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Marble / Stone PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Marble / Stone PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Marble / Stone PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,PETG / Silk PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PETG / Silk PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PETG / Silk PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PETG / Silk PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PLA / PLA+ / HS PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PLA / PLA+ / HS PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PLA / PLA+ / HS PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,PLA / PLA+ / HS PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Silk / Multicolor Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Silk / Multicolor Silk PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Silk / Multicolor Silk PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Silk / Multicolor Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+AMOLEN,Transparent PLA / PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Transparent PLA / PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Transparent PLA / PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Transparent PLA / PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Wood / Walnut / Bamboo PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Wood / Walnut / Bamboo PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+AMOLEN,Wood / Walnut / Bamboo PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,ABS / ABS+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,ABS / ABS+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,ABS / ABS+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,ABS / ABS+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,ASA,0.2,reference only,,No native Generic parent for ASA.
+ANYCUBIC,ASA,0.4,reference only,,No native Generic parent for ASA.
+ANYCUBIC,ASA,0.6,reference only,,No native Generic parent for ASA.
+ANYCUBIC,ASA,0.8,reference only,,No native Generic parent for ASA.
+ANYCUBIC,High-Speed PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,High-Speed PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA-CF / PETG-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA-CF / PETG-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,PLA-CF / PETG-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ANYCUBIC,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ANYCUBIC,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,Glow / Marble / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,Glow / Marble / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,Glow / Marble / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,High-Speed PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,High-Speed PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,High-Speed PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,High-Speed PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,PETG / HS PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PETG / HS PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PETG / HS PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+BIQU,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+BIQU,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Carbon Fiber PLA / PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Carbon Fiber PLA / PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Carbon Fiber PLA / PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Marble / Wood / Glow / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Marble / Wood / Glow / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Marble / Wood / Glow / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,PETG / Silk PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PETG / Silk PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PETG / Silk PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PETG / Silk PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PLA Max / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PLA Max / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PLA Max / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,PLA Max / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Silk / Rainbow Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Silk / Rainbow Silk PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Silk / Rainbow Silk PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,Silk / Rainbow Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+CC3D,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+CC3D,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-ABS,0.2,candidate,Generic ABS @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-ABS,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-ABS,0.8,candidate,Generic ABS @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-PETG / EN-PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-PETG / EN-PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-PETG / EN-PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-PETG / EN-PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-PLA Matte,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-PLA Matte,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-PLA Matte,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-PLA Matte,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,CR-Silk / Hyper Rainbow PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Silk / Hyper Rainbow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Silk / Hyper Rainbow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Silk / Hyper Rainbow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-TPU / HP-TPU 95A,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-TPU / HP-TPU 95A,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-TPU / HP-TPU 95A,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Wood / Luminous PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Wood / Luminous PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,CR-Wood / Luminous PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,HP-ASA,0.2,reference only,,No native Generic parent for ASA.
+Creality,HP-ASA,0.4,reference only,,No native Generic parent for ASA.
+Creality,HP-ASA,0.6,reference only,,No native Generic parent for ASA.
+Creality,HP-ASA,0.8,reference only,,No native Generic parent for ASA.
+Creality,Hyper ABS,0.2,candidate,Generic ABS @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper ABS,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper ABS,0.8,candidate,Generic ABS @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PA6-CF / PPA-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PA6-CF / PPA-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PA6-CF / PPA-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Creality,Hyper PLA / Ender Fast PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA / Ender Fast PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA / Ender Fast PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA / Ender Fast PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+DEEPLEE,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+DEEPLEE,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+DEEPLEE,PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+DEEPLEE,PLA Pro,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+DEEPLEE,PLA+ 2.0 / Rapid PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+DEEPLEE,Rapid PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+DEEPLEE,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,PETG / PETG Pro,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG / PETG Pro,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG / PETG Pro,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG / PETG Pro,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,PLA Pro,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,PLA Pro,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,PLA Pro,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,PLA Pro,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,PLA-CF,0.4,reference only,,No native Generic parent for PLA-CF.
+ELEGOO,PLA-CF,0.6,reference only,,No native Generic parent for PLA-CF.
+ELEGOO,PLA-CF,0.8,reference only,,No native Generic parent for PLA-CF.
+ELEGOO,Rapid PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PLA+,0.2,candidate,Generic PLA+ @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PLA+,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid PLA+,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Rapid TPU 95A / TPU 95A,0.4,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Rapid TPU 95A / TPU 95A,0.6,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Rapid TPU 95A / TPU 95A,0.8,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+ELEGOO,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+ELEGOO,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ABS Archive Starting Point,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ABS+ / eABS+HS,0.2,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ABS+ / eABS+HS,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ABS+ / eABS+HS,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ABS+ / eABS+HS,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ABS+ Archive Starting Point,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ABS+HS Archive Starting Point,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ASA+ Archive Starting Point,0.4,reference only,,No native Generic parent for ASA.
+eSUN,eASA,0.2,reference only,,No native Generic parent for ASA.
+eSUN,eASA,0.4,reference only,,No native Generic parent for ASA.
+eSUN,eASA,0.6,reference only,,No native Generic parent for ASA.
+eSUN,eASA,0.8,reference only,,No native Generic parent for ASA.
+eSUN,ePA Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePETG+HS,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePETG+HS,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePETG+HS,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePETG+HS,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePLA-HS,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-HS,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-HS,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-HS,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-LW,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-LW,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-LW,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-LW,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Matte,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Matte,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Matte,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Matte,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Silk,0.2,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePLA-Silk,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Silk,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-Silk,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,ePLA-ST,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-ST,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-ST,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,ePLA-ST,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,eTPU-95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,eTPU-95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,eTPU-95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,Marble / Wood / Glow / Metal PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,Marble / Wood / Glow / Metal PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,Marble / Wood / Glow / Metal PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,PA12-CF Archive Starting Point,0.4,reference only,,No native Generic parent for PA12-CF.
+eSUN,PA6-CF Archive Starting Point,0.4,reference only,,No native Generic parent for PA6-CF.
+eSUN,PET-CF Archive Starting Point,0.4,reference only,,No native Generic parent for PET-CF.
+eSUN,PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG Archive Starting Point,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 90 -> 80; hot_plate_temp_initial_layer: 90 -> 80; textured_plate_temp: 90 -> 80; textured_plate_temp_initial_layer: 90 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG+HS Archive Starting Point,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG-Basic Archive Starting Point,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG-CF Archive Starting Point,0.4,reference only,,No native Generic parent for PETG-CF.
+eSUN,PETG-HS Archive Starting Point,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PETG-Matte Archive Starting Point,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+eSUN,PLA+ Archive Starting Point,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA+HS Archive Starting Point,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA-Basic Archive Starting Point,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA-CF Archive Starting Point,0.4,reference only,,No native Generic parent for PLA-CF.
+eSUN,PLA-HS Archive Starting Point,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA-Matte Archive Starting Point,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA-Silk Archive Starting Point,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,PLA-ST Archive Starting Point,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+eSUN,TPU-95A Archive Starting Point,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 45 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 45 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,ABS / ABS Pro,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,ABS / ABS Pro,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,ABS / ABS Pro,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,ABS / ABS Pro,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,ASA,0.2,reference only,,No native Generic parent for ASA.
+Flashforge,ASA,0.4,reference only,,No native Generic parent for ASA.
+Flashforge,ASA,0.6,reference only,,No native Generic parent for ASA.
+Flashforge,ASA,0.8,reference only,,No native Generic parent for ASA.
+Flashforge,Galaxy / Wood / Glow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,Galaxy / Wood / Glow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,Galaxy / Wood / Glow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,PA Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA-CF / PAHT-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA-CF / PAHT-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PA-CF / PAHT-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,PETG / PETG Pro,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PETG / PETG Pro,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PETG / PETG Pro,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PETG / PETG Pro,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA / PLA Pro,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA / PLA Pro,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA / PLA Pro,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA / PLA Pro,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA-CF / PETG-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA-CF / PETG-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,PLA-CF / PETG-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,Rapid PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Rapid PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Flashforge,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Flashforge,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Generic,Custom ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Generic,Custom ASA,0.4,reference only,,No native Generic parent for ASA.
+Generic,Custom PA12-CF PAHT-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Generic,Custom PETG PCTG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Generic,Custom PETG+,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Generic,Custom PETG-CF,0.4,reference only,,No native Generic parent for PETG-CF.
+Generic,Custom PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Generic,Custom PLA-CF,0.4,reference only,,No native Generic parent for PLA-CF.
+Generic,Custom Silk PLA+,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,ABS / ABS+ / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,ABS / ABS+ / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,ABS / ABS+ / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,ABS / ABS+ / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Glow / Marble PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Glow / Marble PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Glow / Marble PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,PETG / Translucent PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,PETG / Translucent PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,PETG / Translucent PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,PETG / Translucent PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,Silk / Multicolor Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Silk / Multicolor Silk PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Silk / Multicolor Silk PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,Silk / Multicolor Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+GIANTARM,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+GIANTARM,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,ABS / ABS Pro+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,ABS / ABS Pro+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,ABS / ABS Pro+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,ABS / ABS Pro+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,ASA,0.2,reference only,,No native Generic parent for ASA.
+HATCHBOX,ASA,0.4,reference only,,No native Generic parent for ASA.
+HATCHBOX,ASA,0.6,reference only,,No native Generic parent for ASA.
+HATCHBOX,ASA,0.8,reference only,,No native Generic parent for ASA.
+HATCHBOX,Carbon Fiber PLA / PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Carbon Fiber PLA / PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Carbon Fiber PLA / PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Custom suffix avoids native name collision. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,PLA / PLA Pro+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,PLA / PLA Pro+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,PLA / PLA Pro+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,PLA / PLA Pro+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+HATCHBOX,Wood / Glow / Sparkle PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Wood / Glow / Sparkle PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+HATCHBOX,Wood / Glow / Sparkle PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,ABS / ESD-ABS,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,ABS / ESD-ABS,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,ABS / ESD-ABS,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,ABS / ESD-ABS,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,ASA,0.2,reference only,,No native Generic parent for ASA.
+IEMAI,ASA,0.4,reference only,,No native Generic parent for ASA.
+IEMAI,ASA,0.6,reference only,,No native Generic parent for ASA.
+IEMAI,ASA,0.8,reference only,,No native Generic parent for ASA.
+IEMAI,CF-ABS / CF-ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-ABS / CF-ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-ABS / CF-ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PC / CF-PPS,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PC / CF-PPS,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PC / CF-PPS,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PETG / GF-PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PETG / GF-PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PETG / GF-PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,CF-PLA,0.4,reference only,,No native Generic parent for PLA-CF.
+IEMAI,CF-PLA,0.6,reference only,,No native Generic parent for PLA-CF.
+IEMAI,CF-PLA,0.8,reference only,,No native Generic parent for PLA-CF.
+IEMAI,Glow / Glitter PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,Glow / Glitter PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,Glow / Glitter PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PA12 Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PA12 Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PA12 Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PA12 Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PETG / Clear PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PETG / Clear PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PETG / Clear PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PETG / Clear PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PLA / Rainbow PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PLA / Rainbow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PLA / Rainbow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PLA / Rainbow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PP,0.2,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PP,0.4,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PP,0.6,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,PP,0.8,reference only,,No unambiguous eligible material preset in the master library.
+IEMAI,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+IEMAI,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,ABS / ABS+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Inland,ABS / ABS+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,ABS / ABS+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,ABS / ABS+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,ASA,0.2,reference only,,No native Generic parent for ASA.
+Inland,ASA,0.4,reference only,,No native Generic parent for ASA.
+Inland,ASA,0.6,reference only,,No native Generic parent for ASA.
+Inland,ASA,0.8,reference only,,No native Generic parent for ASA.
+Inland,Glass / Translucent PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Glass / Translucent PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Glass / Translucent PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Glass / Translucent PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Marble / Wood / Glow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Marble / Wood / Glow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Marble / Wood / Glow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Nylon / PA-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Nylon / PA-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Nylon / PA-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG+ High-Speed,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG+ High-Speed,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG+ High-Speed,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG+ High-Speed,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PETG-GF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PETG-GF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PETG-GF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,PLA+ / HS PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PLA+ / HS PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PLA+ / HS PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inland,PLA+ / HS PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Inland,Tough PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Tough PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Tough PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,Tough PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inland,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,ABS,0.2,candidate,Generic ABS @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,ABS,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,ABS,0.8,candidate,Generic ABS @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Glitter / Galaxy / Glow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,Glitter / Galaxy / Glow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,Glitter / Galaxy / Glow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PETG / Clear PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,PETG / Clear PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,PETG / Clear PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,PETG / Clear PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA+,0.2,candidate,Generic PLA+ @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA+,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,PLA+,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Insignia,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Insignia,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,ABS FR V0,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,ABS FR V0,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,ASA,0.4,reference only,,No native Generic parent for ASA.
+Inslogic,ASA,0.6,reference only,,No native Generic parent for ASA.
+Inslogic,Galaxy PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Galaxy PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed Marble PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed Marble PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed PLA Pro,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,High-Speed PLA Pro,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 17 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Multicolor Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Multicolor Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,Nylon PA6/66,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,Nylon PA6/66,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA12-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA12-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA6-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA6-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA6-GF25,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PA6-GF25,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PC-ABS,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PC-ABS,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PEEK,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PEEK,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Inslogic,PETG Pro,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PETG Pro,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PLA Pro,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,PLA Pro,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,WoodFill PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Inslogic,WoodFill PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Carbon Fiber PLA / PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Carbon Fiber PLA / PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Carbon Fiber PLA / PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Marble / Glow / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Marble / Glow / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Marble / Glow / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,PETG / HS PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PETG / HS PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PETG / HS PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PLA / PLA+ / HS PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PLA / PLA+ / HS PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PLA / PLA+ / HS PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,PLA / PLA+ / HS PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Silk / Rainbow Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Silk / Rainbow Silk PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Silk / Rainbow Silk PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Silk / Rainbow Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+iSANMATE,Wood / Bamboo PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Wood / Bamboo PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+iSANMATE,Wood / Bamboo PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Overture,ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,ABS,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,ABS,0.8,candidate,Generic ABS @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,ASA,0.4,reference only,,No native Generic parent for ASA.
+Overture,ASA,0.6,reference only,,No native Generic parent for ASA.
+Overture,ASA,0.8,reference only,,No native Generic parent for ASA.
+Overture,Easy Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Overture,Easy Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Overture,Easy Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Overture,High Speed PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,High Speed PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,High Speed PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12; hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12; hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PETG-CF,0.4,reference only,,No native Generic parent for PETG-CF.
+Overture,PETG-CF,0.6,reference only,,No native Generic parent for PETG-CF.
+Overture,PETG-CF,0.8,reference only,,No native Generic parent for PETG-CF.
+Overture,PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PLA+,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,PLA+,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Overture,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Polymaker,ASA,0.4,reference only,,No native Generic parent for ASA.
+Polymaker,Fiberon PA12-CF / PA612-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Polymaker,Panchroma Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Polymaker,Panchroma Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Polymaker,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Polymaker,PolyLite ABS,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Polymaker,PolyLite PLA Pro / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Polymaker,PolyMax PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Polymaker,PolySonic HS PLA / PLA Pro,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,Carbon Fiber PLA,0.4,reference only,,No native Generic parent for PLA-CF.
+RepRapper,Carbon Fiber PLA,0.6,reference only,,No native Generic parent for PLA-CF.
+RepRapper,Carbon Fiber PLA,0.8,reference only,,No native Generic parent for PLA-CF.
+RepRapper,Dual-Color Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Dual-Color Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Dual-Color Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Dual-Color Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Electrically Conductive PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Electrically Conductive PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Electrically Conductive PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Glow-in-the-Dark PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Glow-in-the-Dark PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,Glow-in-the-Dark PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,PA12-CF / PP-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PA12-CF / PP-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PA12-CF / PP-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+RepRapper,PLA / PLA PRO / MPLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PLA / PLA PRO / MPLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PLA / PLA PRO / MPLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PLA / PLA PRO / MPLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PP,0.2,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PP,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PP,0.6,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,PP,0.8,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,Silk / Rainbow Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,Silk / Rainbow Silk PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,Silk / Rainbow Silk PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+RepRapper,Silk / Rainbow Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,PA Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PA-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,PETG / HS PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PETG / HS PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PETG / HS PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PLA / High-Speed PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PLA / High-Speed PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PLA / High-Speed PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,PLA / High-Speed PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Snapmaker,Wood / Glow / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,Wood / Glow / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Snapmaker,Wood / Glow / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Marble / Glow / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Marble / Glow / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Marble / Glow / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 17 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,PETG / HS PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,PETG / HS PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,PETG / HS PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SOLEYIN,Ultra PLA / HS PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Ultra PLA / HS PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Ultra PLA / HS PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SOLEYIN,Ultra PLA / HS PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,High-Speed PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,High-Speed PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,High-Speed PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,High-Speed PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Marble / Glow / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,Marble / Glow / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,Marble / Glow / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,PETG / HS PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PETG / HS PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PETG / HS PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Sovol,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Sovol,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,ABS / Easy ABS,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,ABS / Easy ABS,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,ABS / Easy ABS,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,ABS / Easy ABS,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,ASA,0.2,reference only,,No native Generic parent for ASA.
+SUNLU,ASA,0.4,reference only,,No native Generic parent for ASA.
+SUNLU,ASA,0.6,reference only,,No native Generic parent for ASA.
+SUNLU,ASA,0.8,reference only,,No native Generic parent for ASA.
+SUNLU,High-Speed Matte PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed Matte PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed Matte PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed Matte PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,High-Speed PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,Marble / Wood / Glow PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,Marble / Wood / Glow PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,Marble / Wood / Glow PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PA12 Nylon,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA12 Nylon,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA12 Nylon,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA12 Nylon,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA6-CF / PA12,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA6-CF20 / PA6-GF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA6-CF20 / PA6-GF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PA6-CF20 / PA6-GF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PC,0.2,candidate,Generic PC @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PC,0.4,candidate,Generic PC @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PC,0.6,candidate,Generic PC @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PC,0.8,candidate,Generic PC @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PETG,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PETG,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PETG,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PETG,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,PETG / HS PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PETG-CF / PLA-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PETG-CF10,0.4,reference only,,No native Generic parent for PETG-CF.
+SUNLU,PETG-CF10,0.6,reference only,,No native Generic parent for PETG-CF.
+SUNLU,PETG-CF10,0.8,reference only,,No native Generic parent for PETG-CF.
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.6,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PLA+ / PLA+ 2.0,0.4,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,PLA-CF,0.4,reference only,,No native Generic parent for PLA-CF.
+SUNLU,PLA-CF,0.6,reference only,,No native Generic parent for PLA-CF.
+SUNLU,PLA-CF,0.8,reference only,,No native Generic parent for PLA-CF.
+SUNLU,Silk PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,Silk PLA+,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,Silk PLA+,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,Silk PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+SUNLU,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+SUNLU,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,95A TPU,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,95A TPU,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,95A TPU,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,ABS-Pro,0.2,candidate,Generic ABS @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,ABS-Pro,0.4,candidate,Generic ABS @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,ABS-Pro,0.6,candidate,Generic ABS @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,ABS-Pro,0.8,candidate,Generic ABS @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,ASA,0.2,reference only,,No native Generic parent for ASA.
+TINMORRY,ASA,0.4,reference only,,No native Generic parent for ASA.
+TINMORRY,ASA,0.6,reference only,,No native Generic parent for ASA.
+TINMORRY,ASA,0.8,reference only,,No native Generic parent for ASA.
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Matte / Metallic PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Matte / Metallic PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Matte / Metallic PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Matte / Metallic PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PET-CF / PET-GF / PC-GF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PET-CF / PET-GF / PC-GF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PET-CF / PET-GF / PC-GF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-CF / PETG-GF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-CF / PETG-GF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-CF / PETG-GF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-ECO / PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-ECO / PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-ECO / PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PETG-ECO / PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PLA / Rapid PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PLA / Rapid PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PLA / Rapid PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PLA / Rapid PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,PLA-CF,0.4,reference only,,No native Generic parent for PLA-CF.
+TINMORRY,PLA-CF,0.6,reference only,,No native Generic parent for PLA-CF.
+TINMORRY,PLA-CF,0.8,reference only,,No native Generic parent for PLA-CF.
+TINMORRY,Silk / Metallic PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Silk / Metallic PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Silk / Metallic PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+TINMORRY,Silk / Metallic PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,Glow / Marble / Glitter PLA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,Glow / Marble / Glitter PLA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,Glow / Marble / Glitter PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,High-Speed PLA+,0.2,candidate,Generic PLA+ @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,High-Speed PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,High-Speed PLA+,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,High-Speed PLA+,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Matte PLA,0.2,candidate,Generic PLA @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Matte PLA,0.4,candidate,Generic PLA @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Matte PLA,0.6,candidate,Generic PLA @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Matte PLA,0.8,candidate,Generic PLA @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,PETG / Rapid PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PETG / Rapid PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PETG / Rapid PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PETG / Rapid PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA / PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA / PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA / PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA / PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA-CF / PETG-CF,0.4,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA-CF / PETG-CF,0.6,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,PLA-CF / PETG-CF,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,Silk PLA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,Silk PLA,0.4,candidate,Generic PLA Silk @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Silk PLA,0.6,candidate,Generic PLA Silk @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,Silk PLA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+Uguess,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+Uguess,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,ABS / ASA,0.2,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,ABS / ASA,0.4,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,ABS / ASA,0.6,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,ABS / ASA,0.8,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,PETG / Transparent PETG,0.2,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,PETG / Transparent PETG,0.4,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,PETG / Transparent PETG,0.6,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,PETG / Transparent PETG,0.8,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,PETG HF,0.2,candidate,Generic PETG @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PETG HF,0.4,candidate,Generic PETG @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PETG HF,0.6,candidate,Generic PETG @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PETG HF,0.8,candidate,Generic PETG @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+,0.2,candidate,Generic PLA+ @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+ Matte,0.2,candidate,Generic PLA+ @Qidi X-Max 3 0.2 nozzle,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+ Matte,0.4,candidate,Generic PLA+ @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+ Matte,0.6,candidate,Generic PLA+ @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,PLA+ Matte,0.8,candidate,Generic PLA+ @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,Silk PLA / Silk PLA+,0.2,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,Silk PLA / Silk PLA+,0.4,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,Silk PLA / Silk PLA+,0.6,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,Silk PLA / Silk PLA+,0.8,reference only,,No unambiguous eligible material preset in the master library.
+YOOPAI,TPU 95A,0.4,candidate,Generic TPU 95A @Qidi X-Max 3 0.4 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,TPU 95A,0.6,candidate,Generic TPU 95A @Qidi X-Max 3 0.6 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."
+YOOPAI,TPU 95A,0.8,candidate,Generic TPU 95A @Qidi X-Max 3 0.8 nozzle,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing."

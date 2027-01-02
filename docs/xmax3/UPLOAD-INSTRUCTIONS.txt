@@ -1,0 +1,1 @@
+Copy the entire xmax3 folder into docs, not its individual contents into docs. Keep all existing printer sections unchanged. Homepage link: xmax3/index.html. Use Git or GitHub Desktop for the many files. Do not publish as a physically tested release.

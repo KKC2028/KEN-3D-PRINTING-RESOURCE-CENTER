@@ -1,0 +1,988 @@
+﻿brand,model,nozzle,status,reason,profile_json
+AMOLEN,Glow / Glitter / Bronze PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Glow / Glitter / Bronze PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Glow / Glitter / Bronze PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Marble / Stone PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Marble / Stone PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Marble / Stone PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/matte-pla-817903/0.2mm/profile.json
+AMOLEN,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/matte-pla-817903/0.4mm/profile.json
+AMOLEN,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/matte-pla-817903/0.6mm/profile.json
+AMOLEN,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/matte-pla-817903/0.8mm/profile.json
+AMOLEN,PETG / Silk PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PETG / Silk PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PETG / Silk PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PETG / Silk PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PLA / PLA+ / HS PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PLA / PLA+ / HS PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PLA / PLA+ / HS PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,PLA / PLA+ / HS PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Silk / Multicolor Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Silk / Multicolor Silk PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Silk / Multicolor Silk PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Silk / Multicolor Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/tpu-95a-3b13ce/0.4mm/profile.json
+AMOLEN,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/tpu-95a-3b13ce/0.6mm/profile.json
+AMOLEN,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/amolen/tpu-95a-3b13ce/0.8mm/profile.json
+AMOLEN,Transparent PLA / PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Transparent PLA / PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Transparent PLA / PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Transparent PLA / PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Wood / Walnut / Bamboo PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Wood / Walnut / Bamboo PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+AMOLEN,Wood / Walnut / Bamboo PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,ABS / ABS+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,ABS / ABS+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,ABS / ABS+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,ABS / ABS+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,ASA,0.2,reference only,No native Generic parent for ASA.,
+ANYCUBIC,ASA,0.4,reference only,No native Generic parent for ASA.,
+ANYCUBIC,ASA,0.6,reference only,No native Generic parent for ASA.,
+ANYCUBIC,ASA,0.8,reference only,No native Generic parent for ASA.,
+ANYCUBIC,High-Speed PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-petg-e883a0/0.2mm/profile.json
+ANYCUBIC,High-Speed PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-petg-e883a0/0.4mm/profile.json
+ANYCUBIC,High-Speed PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-petg-e883a0/0.6mm/profile.json
+ANYCUBIC,High-Speed PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-petg-e883a0/0.8mm/profile.json
+ANYCUBIC,High-Speed PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-pla-50854b/0.2mm/profile.json
+ANYCUBIC,High-Speed PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-pla-50854b/0.4mm/profile.json
+ANYCUBIC,High-Speed PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-pla-50854b/0.6mm/profile.json
+ANYCUBIC,High-Speed PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/high-speed-pla-50854b/0.8mm/profile.json
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,Marble / Wood / Glow / Galaxy PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/matte-pla-817903/0.2mm/profile.json
+ANYCUBIC,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/matte-pla-817903/0.4mm/profile.json
+ANYCUBIC,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/matte-pla-817903/0.6mm/profile.json
+ANYCUBIC,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/matte-pla-817903/0.8mm/profile.json
+ANYCUBIC,PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/petg-c841ac/0.2mm/profile.json
+ANYCUBIC,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/petg-c841ac/0.4mm/profile.json
+ANYCUBIC,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/petg-c841ac/0.6mm/profile.json
+ANYCUBIC,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/petg-c841ac/0.8mm/profile.json
+ANYCUBIC,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA-CF / PETG-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA-CF / PETG-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,PLA-CF / PETG-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/silk-pla-11b25f/0.4mm/profile.json
+ANYCUBIC,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/silk-pla-11b25f/0.6mm/profile.json
+ANYCUBIC,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ANYCUBIC,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/tpu-95a-3b13ce/0.4mm/profile.json
+ANYCUBIC,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/tpu-95a-3b13ce/0.6mm/profile.json
+ANYCUBIC,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/anycubic/tpu-95a-3b13ce/0.8mm/profile.json
+BIQU,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,Glow / Marble / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,Glow / Marble / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,Glow / Marble / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,High-Speed PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/high-speed-pla-50854b/0.2mm/profile.json
+BIQU,High-Speed PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/high-speed-pla-50854b/0.4mm/profile.json
+BIQU,High-Speed PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/high-speed-pla-50854b/0.6mm/profile.json
+BIQU,High-Speed PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/high-speed-pla-50854b/0.8mm/profile.json
+BIQU,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/matte-pla-817903/0.2mm/profile.json
+BIQU,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/matte-pla-817903/0.4mm/profile.json
+BIQU,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/matte-pla-817903/0.6mm/profile.json
+BIQU,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/matte-pla-817903/0.8mm/profile.json
+BIQU,PETG / HS PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PETG / HS PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PETG / HS PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/silk-pla-11b25f/0.4mm/profile.json
+BIQU,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/silk-pla-11b25f/0.6mm/profile.json
+BIQU,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+BIQU,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/tpu-95a-3b13ce/0.4mm/profile.json
+BIQU,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/tpu-95a-3b13ce/0.6mm/profile.json
+BIQU,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/biqu/tpu-95a-3b13ce/0.8mm/profile.json
+CC3D,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Carbon Fiber PLA / PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Carbon Fiber PLA / PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Carbon Fiber PLA / PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Marble / Wood / Glow / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Marble / Wood / Glow / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Marble / Wood / Glow / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/matte-pla-817903/0.2mm/profile.json
+CC3D,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/matte-pla-817903/0.4mm/profile.json
+CC3D,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/matte-pla-817903/0.6mm/profile.json
+CC3D,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/matte-pla-817903/0.8mm/profile.json
+CC3D,PETG / Silk PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PETG / Silk PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PETG / Silk PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PETG / Silk PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PLA Max / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PLA Max / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PLA Max / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,PLA Max / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Silk / Rainbow Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Silk / Rainbow Silk PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Silk / Rainbow Silk PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,Silk / Rainbow Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+CC3D,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/tpu-95a-3b13ce/0.4mm/profile.json
+CC3D,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/tpu-95a-3b13ce/0.6mm/profile.json
+CC3D,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/cc3d/tpu-95a-3b13ce/0.8mm/profile.json
+Creality,CR-ABS,0.2,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-abs-0d77cd/0.2mm/profile.json
+Creality,CR-ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-abs-0d77cd/0.4mm/profile.json
+Creality,CR-ABS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-abs-0d77cd/0.6mm/profile.json
+Creality,CR-ABS,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-abs-0d77cd/0.8mm/profile.json
+Creality,CR-PETG / EN-PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-PETG / EN-PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-PETG / EN-PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-PETG / EN-PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-PLA Matte,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-pla-matte-9f335d/0.2mm/profile.json
+Creality,CR-PLA Matte,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-pla-matte-9f335d/0.4mm/profile.json
+Creality,CR-PLA Matte,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-pla-matte-9f335d/0.6mm/profile.json
+Creality,CR-PLA Matte,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/cr-pla-matte-9f335d/0.8mm/profile.json
+Creality,CR-Silk / Hyper Rainbow PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Silk / Hyper Rainbow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Silk / Hyper Rainbow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Silk / Hyper Rainbow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-TPU / HP-TPU 95A,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-TPU / HP-TPU 95A,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-TPU / HP-TPU 95A,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Wood / Luminous PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Wood / Luminous PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,CR-Wood / Luminous PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Ender-PLA / Ender-PLA+ / CR-PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,HP-ASA,0.2,reference only,No native Generic parent for ASA.,
+Creality,HP-ASA,0.4,reference only,No native Generic parent for ASA.,
+Creality,HP-ASA,0.6,reference only,No native Generic parent for ASA.,
+Creality,HP-ASA,0.8,reference only,No native Generic parent for ASA.,
+Creality,Hyper ABS,0.2,candidate,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-abs-271ff7/0.2mm/profile.json
+Creality,Hyper ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-abs-271ff7/0.4mm/profile.json
+Creality,Hyper ABS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-abs-271ff7/0.6mm/profile.json
+Creality,Hyper ABS,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-abs-271ff7/0.8mm/profile.json
+Creality,Hyper PA6-CF / PPA-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PA6-CF / PPA-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PA6-CF / PPA-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-pc-53fb13/0.2mm/profile.json
+Creality,Hyper PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-pc-53fb13/0.4mm/profile.json
+Creality,Hyper PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-pc-53fb13/0.6mm/profile.json
+Creality,Hyper PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-pc-53fb13/0.8mm/profile.json
+Creality,Hyper PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-petg-29a56e/0.2mm/profile.json
+Creality,Hyper PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-petg-29a56e/0.4mm/profile.json
+Creality,Hyper PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-petg-29a56e/0.6mm/profile.json
+Creality,Hyper PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/creality/hyper-petg-29a56e/0.8mm/profile.json
+Creality,Hyper PLA / Ender Fast PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA / Ender Fast PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA / Ender Fast PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA / Ender Fast PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Creality,Hyper PLA-CF / CR-PLA Carbon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+DEEPLEE,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/matte-pla-817903/0.4mm/profile.json
+DEEPLEE,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/petg-c841ac/0.4mm/profile.json
+DEEPLEE,PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/pla-eafc6b/0.4mm/profile.json
+DEEPLEE,PLA Pro,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/pla-pro-d1300d/0.4mm/profile.json
+DEEPLEE,PLA+ 2.0 / Rapid PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+DEEPLEE,Rapid PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/rapid-petg-8ed64b/0.4mm/profile.json
+DEEPLEE,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/deeplee/silk-pla-11b25f/0.4mm/profile.json
+ELEGOO,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Galaxy / Marble / Wood / Glow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/matte-pla-817903/0.2mm/profile.json
+ELEGOO,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/matte-pla-817903/0.4mm/profile.json
+ELEGOO,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/matte-pla-817903/0.6mm/profile.json
+ELEGOO,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/matte-pla-817903/0.8mm/profile.json
+ELEGOO,PETG / PETG Pro,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG / PETG Pro,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG / PETG Pro,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG / PETG Pro,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PETG-CF / ASA-CF / PAHT-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,PLA Pro,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/pla-pro-d1300d/0.2mm/profile.json
+ELEGOO,PLA Pro,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/pla-pro-d1300d/0.4mm/profile.json
+ELEGOO,PLA Pro,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/pla-pro-d1300d/0.6mm/profile.json
+ELEGOO,PLA Pro,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/pla-pro-d1300d/0.8mm/profile.json
+ELEGOO,PLA-CF,0.4,reference only,No native Generic parent for PLA-CF.,
+ELEGOO,PLA-CF,0.6,reference only,No native Generic parent for PLA-CF.,
+ELEGOO,PLA-CF,0.8,reference only,No native Generic parent for PLA-CF.,
+ELEGOO,Rapid PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-petg-8ed64b/0.2mm/profile.json
+ELEGOO,Rapid PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-petg-8ed64b/0.4mm/profile.json
+ELEGOO,Rapid PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-petg-8ed64b/0.6mm/profile.json
+ELEGOO,Rapid PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-petg-8ed64b/0.8mm/profile.json
+ELEGOO,Rapid PLA+,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-pla-713775/0.2mm/profile.json
+ELEGOO,Rapid PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-pla-713775/0.4mm/profile.json
+ELEGOO,Rapid PLA+,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-pla-713775/0.6mm/profile.json
+ELEGOO,Rapid PLA+,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/rapid-pla-713775/0.8mm/profile.json
+ELEGOO,Rapid TPU 95A / TPU 95A,0.4,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Rapid TPU 95A / TPU 95A,0.6,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Rapid TPU 95A / TPU 95A,0.8,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+ELEGOO,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/silk-pla-11b25f/0.4mm/profile.json
+ELEGOO,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/elegoo/silk-pla-11b25f/0.6mm/profile.json
+ELEGOO,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ABS Archive Starting Point,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/abs-archive-starting-point-4cf654/0.4mm/profile.json
+eSUN,ABS+ / eABS+HS,0.2,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ABS+ / eABS+HS,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ABS+ / eABS+HS,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ABS+ / eABS+HS,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ABS+ Archive Starting Point,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/abs-archive-starting-point-0dcc9c/0.4mm/profile.json
+eSUN,ABS+HS Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/abs-hs-archive-starting-point-a15764/0.4mm/profile.json
+eSUN,ASA+ Archive Starting Point,0.4,reference only,No native Generic parent for ASA.,
+eSUN,eASA,0.2,reference only,No native Generic parent for ASA.,
+eSUN,eASA,0.4,reference only,No native Generic parent for ASA.,
+eSUN,eASA,0.6,reference only,No native Generic parent for ASA.,
+eSUN,eASA,0.8,reference only,No native Generic parent for ASA.,
+eSUN,ePA Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePA-CF / ePAHT-CF / ePA-GF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epc-954ace/0.2mm/profile.json
+eSUN,ePC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epc-954ace/0.4mm/profile.json
+eSUN,ePC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epc-954ace/0.6mm/profile.json
+eSUN,ePC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epc-954ace/0.8mm/profile.json
+eSUN,ePETG+HS,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epetg-hs-cb6d64/0.2mm/profile.json
+eSUN,ePETG+HS,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epetg-hs-cb6d64/0.4mm/profile.json
+eSUN,ePETG+HS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epetg-hs-cb6d64/0.6mm/profile.json
+eSUN,ePETG+HS,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epetg-hs-cb6d64/0.8mm/profile.json
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePLA-CF / ePETG-CF / eABS-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePLA-HS,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-hs-238c15/0.2mm/profile.json
+eSUN,ePLA-HS,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-hs-238c15/0.4mm/profile.json
+eSUN,ePLA-HS,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-hs-238c15/0.6mm/profile.json
+eSUN,ePLA-HS,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-hs-238c15/0.8mm/profile.json
+eSUN,ePLA-LW,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-lw-ceb195/0.2mm/profile.json
+eSUN,ePLA-LW,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-lw-ceb195/0.4mm/profile.json
+eSUN,ePLA-LW,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-lw-ceb195/0.6mm/profile.json
+eSUN,ePLA-LW,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-lw-ceb195/0.8mm/profile.json
+eSUN,ePLA-Matte,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-matte-5ae490/0.2mm/profile.json
+eSUN,ePLA-Matte,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-matte-5ae490/0.4mm/profile.json
+eSUN,ePLA-Matte,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-matte-5ae490/0.6mm/profile.json
+eSUN,ePLA-Matte,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-matte-5ae490/0.8mm/profile.json
+eSUN,ePLA-Silk,0.2,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePLA-Silk,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-silk-1decee/0.4mm/profile.json
+eSUN,ePLA-Silk,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-silk-1decee/0.6mm/profile.json
+eSUN,ePLA-Silk,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,ePLA-ST,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-st-e30359/0.2mm/profile.json
+eSUN,ePLA-ST,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-st-e30359/0.4mm/profile.json
+eSUN,ePLA-ST,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-st-e30359/0.6mm/profile.json
+eSUN,ePLA-ST,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/epla-st-e30359/0.8mm/profile.json
+eSUN,eTPU-95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/etpu-95a-577446/0.4mm/profile.json
+eSUN,eTPU-95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/etpu-95a-577446/0.6mm/profile.json
+eSUN,eTPU-95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/etpu-95a-577446/0.8mm/profile.json
+eSUN,Marble / Wood / Glow / Metal PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,Marble / Wood / Glow / Metal PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,Marble / Wood / Glow / Metal PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,PA12-CF Archive Starting Point,0.4,reference only,No native Generic parent for PA12-CF.,
+eSUN,PA6-CF Archive Starting Point,0.4,reference only,No native Generic parent for PA6-CF.,
+eSUN,PET-CF Archive Starting Point,0.4,reference only,No native Generic parent for PET-CF.,
+eSUN,PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-c841ac/0.2mm/profile.json
+eSUN,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-c841ac/0.4mm/profile.json
+eSUN,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-c841ac/0.6mm/profile.json
+eSUN,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-c841ac/0.8mm/profile.json
+eSUN,PETG Archive Starting Point,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 90 -> 80; hot_plate_temp_initial_layer: 90 -> 80; textured_plate_temp: 90 -> 80; textured_plate_temp_initial_layer: 90 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-archive-starting-point-1cd9b2/0.4mm/profile.json
+eSUN,PETG+HS Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-hs-archive-starting-point-aace65/0.4mm/profile.json
+eSUN,PETG-Basic Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-basic-archive-starting-point-e79e0e/0.4mm/profile.json
+eSUN,PETG-CF Archive Starting Point,0.4,reference only,No native Generic parent for PETG-CF.,
+eSUN,PETG-HS Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-hs-archive-starting-point-58fb38/0.4mm/profile.json
+eSUN,PETG-Matte Archive Starting Point,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/petg-matte-archive-starting-point-9eaa51/0.4mm/profile.json
+eSUN,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+eSUN,PLA+ Archive Starting Point,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-archive-starting-point-4d3a68/0.4mm/profile.json
+eSUN,PLA+HS Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-hs-archive-starting-point-d6fc45/0.4mm/profile.json
+eSUN,PLA-Basic Archive Starting Point,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-basic-archive-starting-point-c1a7ad/0.4mm/profile.json
+eSUN,PLA-CF Archive Starting Point,0.4,reference only,No native Generic parent for PLA-CF.,
+eSUN,PLA-HS Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-hs-archive-starting-point-9f90ca/0.4mm/profile.json
+eSUN,PLA-Matte Archive Starting Point,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-matte-archive-starting-point-9e3636/0.4mm/profile.json
+eSUN,PLA-Silk Archive Starting Point,0.4,candidate,"Native Generic parent matched. textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-silk-archive-starting-point-7bba1b/0.4mm/profile.json
+eSUN,PLA-ST Archive Starting Point,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/pla-st-archive-starting-point-2c7c86/0.4mm/profile.json
+eSUN,TPU-95A Archive Starting Point,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 45 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 45 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/esun/tpu-95a-archive-starting-point-f6f0ff/0.4mm/profile.json
+Flashforge,ABS / ABS Pro,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,ABS / ABS Pro,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,ABS / ABS Pro,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,ABS / ABS Pro,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,ASA,0.2,reference only,No native Generic parent for ASA.,
+Flashforge,ASA,0.4,reference only,No native Generic parent for ASA.,
+Flashforge,ASA,0.6,reference only,No native Generic parent for ASA.,
+Flashforge,ASA,0.8,reference only,No native Generic parent for ASA.,
+Flashforge,Galaxy / Wood / Glow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,Galaxy / Wood / Glow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,Galaxy / Wood / Glow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/matte-pla-817903/0.2mm/profile.json
+Flashforge,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/matte-pla-817903/0.4mm/profile.json
+Flashforge,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/matte-pla-817903/0.6mm/profile.json
+Flashforge,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/matte-pla-817903/0.8mm/profile.json
+Flashforge,PA Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA-CF / PAHT-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA-CF / PAHT-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PA-CF / PAHT-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/pc-21d017/0.2mm/profile.json
+Flashforge,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/pc-21d017/0.4mm/profile.json
+Flashforge,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/pc-21d017/0.6mm/profile.json
+Flashforge,PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/pc-21d017/0.8mm/profile.json
+Flashforge,PETG / PETG Pro,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PETG / PETG Pro,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PETG / PETG Pro,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PETG / PETG Pro,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA / PLA Pro,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA / PLA Pro,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA / PLA Pro,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA / PLA Pro,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA-CF / PETG-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA-CF / PETG-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,PLA-CF / PETG-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,Rapid PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-petg-8ed64b/0.2mm/profile.json
+Flashforge,Rapid PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-petg-8ed64b/0.4mm/profile.json
+Flashforge,Rapid PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-petg-8ed64b/0.6mm/profile.json
+Flashforge,Rapid PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-petg-8ed64b/0.8mm/profile.json
+Flashforge,Rapid PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-pla-ec8320/0.2mm/profile.json
+Flashforge,Rapid PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-pla-ec8320/0.4mm/profile.json
+Flashforge,Rapid PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-pla-ec8320/0.6mm/profile.json
+Flashforge,Rapid PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/rapid-pla-ec8320/0.8mm/profile.json
+Flashforge,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/silk-pla-11b25f/0.4mm/profile.json
+Flashforge,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/silk-pla-11b25f/0.6mm/profile.json
+Flashforge,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Flashforge,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/tpu-95a-3b13ce/0.4mm/profile.json
+Flashforge,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/tpu-95a-3b13ce/0.6mm/profile.json
+Flashforge,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/flashforge/tpu-95a-3b13ce/0.8mm/profile.json
+Generic,Custom ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/generic/custom-abs-47c565/0.4mm/profile.json
+Generic,Custom ASA,0.4,reference only,No native Generic parent for ASA.,
+Generic,Custom PA12-CF PAHT-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Generic,Custom PETG PCTG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Generic,Custom PETG+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/generic/custom-petg-0f34a1/0.4mm/profile.json
+Generic,Custom PETG-CF,0.4,reference only,No native Generic parent for PETG-CF.,
+Generic,Custom PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/generic/custom-pla-132c55/0.4mm/profile.json
+Generic,Custom PLA-CF,0.4,reference only,No native Generic parent for PLA-CF.,
+Generic,Custom Silk PLA+,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/generic/custom-silk-pla-21a629/0.4mm/profile.json
+GIANTARM,ABS / ABS+ / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,ABS / ABS+ / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,ABS / ABS+ / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,ABS / ABS+ / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Glow / Marble PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Glow / Marble PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Glow / Marble PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/matte-pla-817903/0.2mm/profile.json
+GIANTARM,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/matte-pla-817903/0.4mm/profile.json
+GIANTARM,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/matte-pla-817903/0.6mm/profile.json
+GIANTARM,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/matte-pla-817903/0.8mm/profile.json
+GIANTARM,PETG / Translucent PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,PETG / Translucent PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,PETG / Translucent PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,PETG / Translucent PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/pla-eafc6b/0.2mm/profile.json
+GIANTARM,PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/pla-eafc6b/0.4mm/profile.json
+GIANTARM,PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/pla-eafc6b/0.6mm/profile.json
+GIANTARM,PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/pla-eafc6b/0.8mm/profile.json
+GIANTARM,Silk / Multicolor Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Silk / Multicolor Silk PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Silk / Multicolor Silk PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,Silk / Multicolor Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+GIANTARM,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/tpu-95a-3b13ce/0.4mm/profile.json
+GIANTARM,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/tpu-95a-3b13ce/0.6mm/profile.json
+GIANTARM,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/giantarm/tpu-95a-3b13ce/0.8mm/profile.json
+HATCHBOX,ABS / ABS Pro+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,ABS / ABS Pro+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,ABS / ABS Pro+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,ABS / ABS Pro+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,ASA,0.2,reference only,No native Generic parent for ASA.,
+HATCHBOX,ASA,0.4,reference only,No native Generic parent for ASA.,
+HATCHBOX,ASA,0.6,reference only,No native Generic parent for ASA.,
+HATCHBOX,ASA,0.8,reference only,No native Generic parent for ASA.,
+HATCHBOX,Carbon Fiber PLA / PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Carbon Fiber PLA / PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Carbon Fiber PLA / PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/matte-pla-817903/0.2mm/profile.json
+HATCHBOX,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/matte-pla-817903/0.4mm/profile.json
+HATCHBOX,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/matte-pla-817903/0.6mm/profile.json
+HATCHBOX,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/matte-pla-817903/0.8mm/profile.json
+HATCHBOX,Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,PETG,0.2,candidate,"Native Generic parent matched. Custom suffix avoids native name collision. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/petg-c841ac/0.2mm/profile.json
+HATCHBOX,PETG,0.4,candidate,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/petg-c841ac/0.4mm/profile.json
+HATCHBOX,PETG,0.6,candidate,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/petg-c841ac/0.6mm/profile.json
+HATCHBOX,PETG,0.8,candidate,"Native Generic parent matched. Custom suffix avoids native name collision; filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/petg-c841ac/0.8mm/profile.json
+HATCHBOX,PLA / PLA Pro+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,PLA / PLA Pro+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,PLA / PLA Pro+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,PLA / PLA Pro+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/silk-pla-11b25f/0.4mm/profile.json
+HATCHBOX,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/silk-pla-11b25f/0.6mm/profile.json
+HATCHBOX,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/tpu-95a-3b13ce/0.4mm/profile.json
+HATCHBOX,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/tpu-95a-3b13ce/0.6mm/profile.json
+HATCHBOX,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/hatchbox/tpu-95a-3b13ce/0.8mm/profile.json
+HATCHBOX,Wood / Glow / Sparkle PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Wood / Glow / Sparkle PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+HATCHBOX,Wood / Glow / Sparkle PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,ABS / ESD-ABS,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,ABS / ESD-ABS,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,ABS / ESD-ABS,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,ABS / ESD-ABS,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,ASA,0.2,reference only,No native Generic parent for ASA.,
+IEMAI,ASA,0.4,reference only,No native Generic parent for ASA.,
+IEMAI,ASA,0.6,reference only,No native Generic parent for ASA.,
+IEMAI,ASA,0.8,reference only,No native Generic parent for ASA.,
+IEMAI,CF-ABS / CF-ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-ABS / CF-ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-ABS / CF-ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PA12 / GF-PA12 / CF-PA6,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PC / CF-PPS,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PC / CF-PPS,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PC / CF-PPS,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PETG / GF-PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PETG / GF-PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PETG / GF-PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,CF-PLA,0.4,reference only,No native Generic parent for PLA-CF.,
+IEMAI,CF-PLA,0.6,reference only,No native Generic parent for PLA-CF.,
+IEMAI,CF-PLA,0.8,reference only,No native Generic parent for PLA-CF.,
+IEMAI,Glow / Glitter PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,Glow / Glitter PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,Glow / Glitter PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PA12 Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PA12 Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PA12 Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PA12 Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/pc-21d017/0.2mm/profile.json
+IEMAI,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/pc-21d017/0.4mm/profile.json
+IEMAI,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/pc-21d017/0.6mm/profile.json
+IEMAI,PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/pc-21d017/0.8mm/profile.json
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PEI 1010 / PEI 9085 / PPSU,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PETG / Clear PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PETG / Clear PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PETG / Clear PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PETG / Clear PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PLA / Rainbow PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PLA / Rainbow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PLA / Rainbow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PLA / Rainbow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PP,0.2,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PP,0.4,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PP,0.6,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,PP,0.8,reference only,No unambiguous eligible material preset in the master library.,
+IEMAI,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/tpu-95a-3b13ce/0.4mm/profile.json
+IEMAI,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/tpu-95a-3b13ce/0.6mm/profile.json
+IEMAI,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/iemai/tpu-95a-3b13ce/0.8mm/profile.json
+Inland,ABS / ABS+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Inland,ABS / ABS+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,ABS / ABS+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,ABS / ABS+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,ASA,0.2,reference only,No native Generic parent for ASA.,
+Inland,ASA,0.4,reference only,No native Generic parent for ASA.,
+Inland,ASA,0.6,reference only,No native Generic parent for ASA.,
+Inland,ASA,0.8,reference only,No native Generic parent for ASA.,
+Inland,Glass / Translucent PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Glass / Translucent PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Glass / Translucent PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Glass / Translucent PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Marble / Wood / Glow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Marble / Wood / Glow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Marble / Wood / Glow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/matte-pla-817903/0.2mm/profile.json
+Inland,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/matte-pla-817903/0.4mm/profile.json
+Inland,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/matte-pla-817903/0.6mm/profile.json
+Inland,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/matte-pla-817903/0.8mm/profile.json
+Inland,Nylon / PA-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Nylon / PA-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Nylon / PA-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pc-21d017/0.2mm/profile.json
+Inland,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pc-21d017/0.4mm/profile.json
+Inland,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pc-21d017/0.6mm/profile.json
+Inland,PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pc-21d017/0.8mm/profile.json
+Inland,PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-c841ac/0.2mm/profile.json
+Inland,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-c841ac/0.4mm/profile.json
+Inland,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-c841ac/0.6mm/profile.json
+Inland,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-c841ac/0.8mm/profile.json
+Inland,PETG+ High-Speed,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-high-speed-953b9c/0.2mm/profile.json
+Inland,PETG+ High-Speed,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-high-speed-953b9c/0.4mm/profile.json
+Inland,PETG+ High-Speed,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-high-speed-953b9c/0.6mm/profile.json
+Inland,PETG+ High-Speed,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/petg-high-speed-953b9c/0.8mm/profile.json
+Inland,PETG-GF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PETG-GF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PETG-GF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pla-eafc6b/0.2mm/profile.json
+Inland,PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pla-eafc6b/0.4mm/profile.json
+Inland,PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pla-eafc6b/0.6mm/profile.json
+Inland,PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/pla-eafc6b/0.8mm/profile.json
+Inland,PLA+ / HS PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PLA+ / HS PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PLA+ / HS PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inland,PLA+ / HS PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/silk-pla-11b25f/0.4mm/profile.json
+Inland,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/silk-pla-11b25f/0.6mm/profile.json
+Inland,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Inland,Tough PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tough-pla-5b67f4/0.2mm/profile.json
+Inland,Tough PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tough-pla-5b67f4/0.4mm/profile.json
+Inland,Tough PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tough-pla-5b67f4/0.6mm/profile.json
+Inland,Tough PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tough-pla-5b67f4/0.8mm/profile.json
+Inland,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tpu-95a-3b13ce/0.4mm/profile.json
+Inland,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tpu-95a-3b13ce/0.6mm/profile.json
+Inland,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inland/tpu-95a-3b13ce/0.8mm/profile.json
+Insignia,ABS,0.2,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/abs-831a73/0.2mm/profile.json
+Insignia,ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/abs-831a73/0.4mm/profile.json
+Insignia,ABS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/abs-831a73/0.6mm/profile.json
+Insignia,ABS,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/abs-831a73/0.8mm/profile.json
+Insignia,Glitter / Galaxy / Glow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,Glitter / Galaxy / Glow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,Glitter / Galaxy / Glow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/matte-pla-817903/0.2mm/profile.json
+Insignia,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/matte-pla-817903/0.4mm/profile.json
+Insignia,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/matte-pla-817903/0.6mm/profile.json
+Insignia,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/matte-pla-817903/0.8mm/profile.json
+Insignia,PETG / Clear PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,PETG / Clear PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,PETG / Clear PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,PETG / Clear PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-eafc6b/0.2mm/profile.json
+Insignia,PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-eafc6b/0.4mm/profile.json
+Insignia,PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-eafc6b/0.6mm/profile.json
+Insignia,PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-eafc6b/0.8mm/profile.json
+Insignia,PLA+,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-b31dce/0.2mm/profile.json
+Insignia,PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-b31dce/0.4mm/profile.json
+Insignia,PLA+,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-b31dce/0.6mm/profile.json
+Insignia,PLA+,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/pla-b31dce/0.8mm/profile.json
+Insignia,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/silk-pla-11b25f/0.4mm/profile.json
+Insignia,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/silk-pla-11b25f/0.6mm/profile.json
+Insignia,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Insignia,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/tpu-95a-3b13ce/0.4mm/profile.json
+Insignia,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/tpu-95a-3b13ce/0.6mm/profile.json
+Insignia,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/insignia/tpu-95a-3b13ce/0.8mm/profile.json
+Inslogic,ABS FR V0,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/abs-fr-v0-546363/0.4mm/profile.json
+Inslogic,ABS FR V0,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/abs-fr-v0-546363/0.6mm/profile.json
+Inslogic,ASA,0.4,reference only,No native Generic parent for ASA.,
+Inslogic,ASA,0.6,reference only,No native Generic parent for ASA.,
+Inslogic,Galaxy PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/galaxy-pla-0eb7f5/0.4mm/profile.json
+Inslogic,Galaxy PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/galaxy-pla-0eb7f5/0.6mm/profile.json
+Inslogic,High-Speed Marble PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-marble-pla-7836c0/0.4mm/profile.json
+Inslogic,High-Speed Marble PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-marble-pla-7836c0/0.6mm/profile.json
+Inslogic,High-Speed PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-pla-50854b/0.4mm/profile.json
+Inslogic,High-Speed PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-pla-50854b/0.6mm/profile.json
+Inslogic,High-Speed PLA Pro,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-pla-pro-fd9192/0.4mm/profile.json
+Inslogic,High-Speed PLA Pro,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/high-speed-pla-pro-fd9192/0.6mm/profile.json
+Inslogic,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 17 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/matte-pla-817903/0.4mm/profile.json
+Inslogic,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/matte-pla-817903/0.6mm/profile.json
+Inslogic,Multicolor Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/multicolor-silk-pla-2b87fd/0.4mm/profile.json
+Inslogic,Multicolor Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/multicolor-silk-pla-2b87fd/0.6mm/profile.json
+Inslogic,Nylon PA6/66,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,Nylon PA6/66,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA12-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA12-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA6-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA6-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA6-GF25,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PA6-GF25,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pc-21d017/0.4mm/profile.json
+Inslogic,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pc-21d017/0.6mm/profile.json
+Inslogic,PC-ABS,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pc-abs-f33e68/0.4mm/profile.json
+Inslogic,PC-ABS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pc-abs-f33e68/0.6mm/profile.json
+Inslogic,PEEK,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PEEK,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Inslogic,PETG Pro,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/petg-pro-77c951/0.4mm/profile.json
+Inslogic,PETG Pro,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/petg-pro-77c951/0.6mm/profile.json
+Inslogic,PLA Pro,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pla-pro-d1300d/0.4mm/profile.json
+Inslogic,PLA Pro,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/pla-pro-d1300d/0.6mm/profile.json
+Inslogic,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/tpu-95a-3b13ce/0.4mm/profile.json
+Inslogic,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 55 -> 35; hot_plate_temp_initial_layer: 55 -> 35; textured_plate_temp: 55 -> 35; textured_plate_temp_initial_layer: 55 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/tpu-95a-3b13ce/0.6mm/profile.json
+Inslogic,WoodFill PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/woodfill-pla-3aaa44/0.4mm/profile.json
+Inslogic,WoodFill PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/inslogic/woodfill-pla-3aaa44/0.6mm/profile.json
+iSANMATE,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Carbon Fiber PLA / PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Carbon Fiber PLA / PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Carbon Fiber PLA / PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Marble / Glow / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Marble / Glow / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Marble / Glow / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/matte-pla-817903/0.2mm/profile.json
+iSANMATE,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/matte-pla-817903/0.4mm/profile.json
+iSANMATE,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/matte-pla-817903/0.6mm/profile.json
+iSANMATE,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/matte-pla-817903/0.8mm/profile.json
+iSANMATE,PETG / HS PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PETG / HS PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PETG / HS PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PLA / PLA+ / HS PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PLA / PLA+ / HS PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PLA / PLA+ / HS PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,PLA / PLA+ / HS PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Silk / Rainbow Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Silk / Rainbow Silk PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Silk / Rainbow Silk PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Silk / Rainbow Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/tpu-95a-3b13ce/0.4mm/profile.json
+iSANMATE,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/tpu-95a-3b13ce/0.6mm/profile.json
+iSANMATE,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/isanmate/tpu-95a-3b13ce/0.8mm/profile.json
+iSANMATE,Wood / Bamboo PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Wood / Bamboo PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+iSANMATE,Wood / Bamboo PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Overture,ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/abs-831a73/0.4mm/profile.json
+Overture,ABS,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/abs-831a73/0.6mm/profile.json
+Overture,ABS,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/abs-831a73/0.8mm/profile.json
+Overture,ASA,0.4,reference only,No native Generic parent for ASA.,
+Overture,ASA,0.6,reference only,No native Generic parent for ASA.,
+Overture,ASA,0.8,reference only,No native Generic parent for ASA.,
+Overture,Easy Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Overture,Easy Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Overture,Easy Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Overture,High Speed PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/high-speed-petg-273659/0.4mm/profile.json
+Overture,High Speed PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/high-speed-petg-273659/0.6mm/profile.json
+Overture,High Speed PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/high-speed-petg-273659/0.8mm/profile.json
+Overture,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/matte-pla-817903/0.4mm/profile.json
+Overture,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/matte-pla-817903/0.6mm/profile.json
+Overture,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/matte-pla-817903/0.8mm/profile.json
+Overture,PETG,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/petg-c841ac/0.4mm/profile.json
+Overture,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12; hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/petg-c841ac/0.6mm/profile.json
+Overture,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12; hot_plate_temp_initial_layer: 85 -> 80; textured_plate_temp_initial_layer: 85 -> 80. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/petg-c841ac/0.8mm/profile.json
+Overture,PETG-CF,0.4,reference only,No native Generic parent for PETG-CF.,
+Overture,PETG-CF,0.6,reference only,No native Generic parent for PETG-CF.,
+Overture,PETG-CF,0.8,reference only,No native Generic parent for PETG-CF.,
+Overture,PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-eafc6b/0.4mm/profile.json
+Overture,PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-eafc6b/0.6mm/profile.json
+Overture,PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-eafc6b/0.8mm/profile.json
+Overture,PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-b31dce/0.4mm/profile.json
+Overture,PLA+,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-b31dce/0.6mm/profile.json
+Overture,PLA+,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/pla-b31dce/0.8mm/profile.json
+Overture,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/silk-pla-11b25f/0.4mm/profile.json
+Overture,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/overture/silk-pla-11b25f/0.6mm/profile.json
+Overture,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Polymaker,ASA,0.4,reference only,No native Generic parent for ASA.,
+Polymaker,Fiberon PA12-CF / PA612-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Polymaker,Panchroma Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/polymaker/panchroma-matte-pla-548d6c/0.4mm/profile.json
+Polymaker,Panchroma Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/polymaker/panchroma-silk-pla-293d40/0.4mm/profile.json
+Polymaker,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/polymaker/petg-c841ac/0.4mm/profile.json
+Polymaker,PolyLite ABS,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 100 -> 90; hot_plate_temp_initial_layer: 105 -> 90; textured_plate_temp: 100 -> 90; textured_plate_temp_initial_layer: 105 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/polymaker/polylite-abs-7cb46e/0.4mm/profile.json
+Polymaker,PolyLite PLA Pro / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Polymaker,PolyMax PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/polymaker/polymax-pc-9d4ff5/0.4mm/profile.json
+Polymaker,PolySonic HS PLA / PLA Pro,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,Carbon Fiber PLA,0.4,reference only,No native Generic parent for PLA-CF.,
+RepRapper,Carbon Fiber PLA,0.6,reference only,No native Generic parent for PLA-CF.,
+RepRapper,Carbon Fiber PLA,0.8,reference only,No native Generic parent for PLA-CF.,
+RepRapper,Dual-Color Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/dual-color-matte-pla-0a2a15/0.2mm/profile.json
+RepRapper,Dual-Color Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/dual-color-matte-pla-0a2a15/0.4mm/profile.json
+RepRapper,Dual-Color Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/dual-color-matte-pla-0a2a15/0.6mm/profile.json
+RepRapper,Dual-Color Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/dual-color-matte-pla-0a2a15/0.8mm/profile.json
+RepRapper,Electrically Conductive PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/electrically-conductive-pla-20e3a2/0.4mm/profile.json
+RepRapper,Electrically Conductive PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/electrically-conductive-pla-20e3a2/0.6mm/profile.json
+RepRapper,Electrically Conductive PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/electrically-conductive-pla-20e3a2/0.8mm/profile.json
+RepRapper,Glow-in-the-Dark PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/glow-in-the-dark-pla-5d59d0/0.4mm/profile.json
+RepRapper,Glow-in-the-Dark PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/glow-in-the-dark-pla-5d59d0/0.6mm/profile.json
+RepRapper,Glow-in-the-Dark PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/glow-in-the-dark-pla-5d59d0/0.8mm/profile.json
+RepRapper,PA12-CF / PP-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PA12-CF / PP-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PA12-CF / PP-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/petg-c841ac/0.4mm/profile.json
+RepRapper,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/petg-c841ac/0.6mm/profile.json
+RepRapper,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/reprapper/petg-c841ac/0.8mm/profile.json
+RepRapper,PLA / PLA PRO / MPLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PLA / PLA PRO / MPLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PLA / PLA PRO / MPLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PLA / PLA PRO / MPLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PP,0.2,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PP,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PP,0.6,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,PP,0.8,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,Silk / Rainbow Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,Silk / Rainbow Silk PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,Silk / Rainbow Silk PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+RepRapper,Silk / Rainbow Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/matte-pla-817903/0.2mm/profile.json
+Snapmaker,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/matte-pla-817903/0.4mm/profile.json
+Snapmaker,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/matte-pla-817903/0.6mm/profile.json
+Snapmaker,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/matte-pla-817903/0.8mm/profile.json
+Snapmaker,PA Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PA-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/pc-21d017/0.2mm/profile.json
+Snapmaker,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/pc-21d017/0.4mm/profile.json
+Snapmaker,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/pc-21d017/0.6mm/profile.json
+Snapmaker,PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/pc-21d017/0.8mm/profile.json
+Snapmaker,PETG / HS PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PETG / HS PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PETG / HS PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PLA / High-Speed PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PLA / High-Speed PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PLA / High-Speed PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,PLA / High-Speed PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/silk-pla-11b25f/0.4mm/profile.json
+Snapmaker,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/silk-pla-11b25f/0.6mm/profile.json
+Snapmaker,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/tpu-95a-3b13ce/0.4mm/profile.json
+Snapmaker,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/tpu-95a-3b13ce/0.6mm/profile.json
+Snapmaker,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/snapmaker/tpu-95a-3b13ce/0.8mm/profile.json
+Snapmaker,Wood / Glow / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,Wood / Glow / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Snapmaker,Wood / Glow / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Marble / Glow / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Marble / Glow / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Marble / Glow / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/matte-pla-817903/0.2mm/profile.json
+SOLEYIN,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 17 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/matte-pla-817903/0.4mm/profile.json
+SOLEYIN,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/matte-pla-817903/0.6mm/profile.json
+SOLEYIN,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/matte-pla-817903/0.8mm/profile.json
+SOLEYIN,PETG / HS PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,PETG / HS PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,PETG / HS PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/silk-pla-11b25f/0.4mm/profile.json
+SOLEYIN,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/silk-pla-11b25f/0.6mm/profile.json
+SOLEYIN,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/tpu-95a-3b13ce/0.4mm/profile.json
+SOLEYIN,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/tpu-95a-3b13ce/0.6mm/profile.json
+SOLEYIN,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/soleyin/tpu-95a-3b13ce/0.8mm/profile.json
+SOLEYIN,Ultra PLA / HS PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Ultra PLA / HS PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Ultra PLA / HS PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SOLEYIN,Ultra PLA / HS PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,High-Speed PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/high-speed-pla-50854b/0.2mm/profile.json
+Sovol,High-Speed PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/high-speed-pla-50854b/0.4mm/profile.json
+Sovol,High-Speed PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/high-speed-pla-50854b/0.6mm/profile.json
+Sovol,High-Speed PLA,0.8,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/high-speed-pla-50854b/0.8mm/profile.json
+Sovol,Marble / Glow / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,Marble / Glow / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,Marble / Glow / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/matte-pla-817903/0.2mm/profile.json
+Sovol,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/matte-pla-817903/0.4mm/profile.json
+Sovol,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/matte-pla-817903/0.6mm/profile.json
+Sovol,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/matte-pla-817903/0.8mm/profile.json
+Sovol,PETG / HS PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PETG / HS PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PETG / HS PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/silk-pla-11b25f/0.4mm/profile.json
+Sovol,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/silk-pla-11b25f/0.6mm/profile.json
+Sovol,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Sovol,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/tpu-95a-3b13ce/0.4mm/profile.json
+Sovol,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/tpu-95a-3b13ce/0.6mm/profile.json
+Sovol,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sovol/tpu-95a-3b13ce/0.8mm/profile.json
+SUNLU,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,ABS / Easy ABS,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,ABS / Easy ABS,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,ABS / Easy ABS,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,ABS / Easy ABS,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,ASA,0.2,reference only,No native Generic parent for ASA.,
+SUNLU,ASA,0.4,reference only,No native Generic parent for ASA.,
+SUNLU,ASA,0.6,reference only,No native Generic parent for ASA.,
+SUNLU,ASA,0.8,reference only,No native Generic parent for ASA.,
+SUNLU,High-Speed Matte PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-matte-petg-d9006e/0.2mm/profile.json
+SUNLU,High-Speed Matte PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-matte-petg-d9006e/0.4mm/profile.json
+SUNLU,High-Speed Matte PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-matte-petg-d9006e/0.6mm/profile.json
+SUNLU,High-Speed Matte PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-matte-petg-d9006e/0.8mm/profile.json
+SUNLU,High-Speed PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-pla-50854b/0.2mm/profile.json
+SUNLU,High-Speed PLA,0.4,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-pla-50854b/0.4mm/profile.json
+SUNLU,High-Speed PLA,0.6,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/high-speed-pla-50854b/0.6mm/profile.json
+SUNLU,High-Speed PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,Marble / Wood / Glow PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,Marble / Wood / Glow PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,Marble / Wood / Glow PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/matte-pla-817903/0.2mm/profile.json
+SUNLU,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 15 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/matte-pla-817903/0.4mm/profile.json
+SUNLU,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/matte-pla-817903/0.6mm/profile.json
+SUNLU,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/matte-pla-817903/0.8mm/profile.json
+SUNLU,PA12 Nylon,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA12 Nylon,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA12 Nylon,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA12 Nylon,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA6-CF / PA12,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA6-CF20 / PA6-GF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA6-CF20 / PA6-GF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PA6-CF20 / PA6-GF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PC,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/pc-21d017/0.2mm/profile.json
+SUNLU,PC,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/pc-21d017/0.4mm/profile.json
+SUNLU,PC,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/pc-21d017/0.6mm/profile.json
+SUNLU,PC,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 10 -> 8. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/pc-21d017/0.8mm/profile.json
+SUNLU,PETG,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/petg-c841ac/0.2mm/profile.json
+SUNLU,PETG,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/petg-c841ac/0.4mm/profile.json
+SUNLU,PETG,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/petg-c841ac/0.6mm/profile.json
+SUNLU,PETG,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/petg-c841ac/0.8mm/profile.json
+SUNLU,PETG / HS PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PETG-CF / PLA-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PETG-CF10,0.4,reference only,No native Generic parent for PETG-CF.,
+SUNLU,PETG-CF10,0.6,reference only,No native Generic parent for PETG-CF.,
+SUNLU,PETG-CF10,0.8,reference only,No native Generic parent for PETG-CF.,
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.6,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PLA / PLA+ / PLA+ 2.0,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PLA+ / PLA+ 2.0,0.4,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,PLA-CF,0.4,reference only,No native Generic parent for PLA-CF.,
+SUNLU,PLA-CF,0.6,reference only,No native Generic parent for PLA-CF.,
+SUNLU,PLA-CF,0.8,reference only,No native Generic parent for PLA-CF.,
+SUNLU,Silk PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,Silk PLA+,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/silk-pla-cc6f86/0.4mm/profile.json
+SUNLU,Silk PLA+,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 60 -> 55; hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/silk-pla-cc6f86/0.6mm/profile.json
+SUNLU,Silk PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+SUNLU,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/tpu-95a-3b13ce/0.4mm/profile.json
+SUNLU,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/tpu-95a-3b13ce/0.6mm/profile.json
+SUNLU,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/sunlu/tpu-95a-3b13ce/0.8mm/profile.json
+TINMORRY,95A TPU,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/95a-tpu-0c6b04/0.4mm/profile.json
+TINMORRY,95A TPU,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/95a-tpu-0c6b04/0.6mm/profile.json
+TINMORRY,95A TPU,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 45 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 45 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/95a-tpu-0c6b04/0.8mm/profile.json
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,ABS-CF / ABS-GF / ASA-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,ABS-Pro,0.2,candidate,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/abs-pro-191a70/0.2mm/profile.json
+TINMORRY,ABS-Pro,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/abs-pro-191a70/0.4mm/profile.json
+TINMORRY,ABS-Pro,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 22 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/abs-pro-191a70/0.6mm/profile.json
+TINMORRY,ABS-Pro,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 24.5 -> 17; hot_plate_temp: 95 -> 90; hot_plate_temp_initial_layer: 100 -> 90; textured_plate_temp: 95 -> 90; textured_plate_temp_initial_layer: 100 -> 90. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/abs-pro-191a70/0.8mm/profile.json
+TINMORRY,ASA,0.2,reference only,No native Generic parent for ASA.,
+TINMORRY,ASA,0.4,reference only,No native Generic parent for ASA.,
+TINMORRY,ASA,0.6,reference only,No native Generic parent for ASA.,
+TINMORRY,ASA,0.8,reference only,No native Generic parent for ASA.,
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Galaxy / Marble / Glow PLA & PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Matte / Metallic PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Matte / Metallic PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Matte / Metallic PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Matte / Metallic PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Matte PLA,0.2,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/matte-pla-817903/0.2mm/profile.json
+TINMORRY,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/matte-pla-817903/0.4mm/profile.json
+TINMORRY,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/matte-pla-817903/0.6mm/profile.json
+TINMORRY,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14; hot_plate_temp_initial_layer: 65 -> 60; textured_plate_temp_initial_layer: 65 -> 60. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/tinmorry/matte-pla-817903/0.8mm/profile.json
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PA6-CF / PA6-GF / PAHT-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PET-CF / PET-GF / PC-GF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PET-CF / PET-GF / PC-GF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PET-CF / PET-GF / PC-GF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-CF / PETG-GF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-CF / PETG-GF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-CF / PETG-GF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-ECO / PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-ECO / PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-ECO / PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PETG-ECO / PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PLA / Rapid PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PLA / Rapid PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PLA / Rapid PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PLA / Rapid PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,PLA-CF,0.4,reference only,No native Generic parent for PLA-CF.,
+TINMORRY,PLA-CF,0.6,reference only,No native Generic parent for PLA-CF.,
+TINMORRY,PLA-CF,0.8,reference only,No native Generic parent for PLA-CF.,
+TINMORRY,Silk / Metallic PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Silk / Metallic PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Silk / Metallic PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+TINMORRY,Silk / Metallic PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,Glow / Marble / Glitter PLA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,Glow / Marble / Glitter PLA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,Glow / Marble / Glitter PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,High-Speed PLA+,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/high-speed-pla-a7256a/0.2mm/profile.json
+Uguess,High-Speed PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/high-speed-pla-a7256a/0.4mm/profile.json
+Uguess,High-Speed PLA+,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/high-speed-pla-a7256a/0.6mm/profile.json
+Uguess,High-Speed PLA+,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/high-speed-pla-a7256a/0.8mm/profile.json
+Uguess,Matte PLA,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/matte-pla-817903/0.2mm/profile.json
+Uguess,Matte PLA,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/matte-pla-817903/0.4mm/profile.json
+Uguess,Matte PLA,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/matte-pla-817903/0.6mm/profile.json
+Uguess,Matte PLA,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 14. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/matte-pla-817903/0.8mm/profile.json
+Uguess,PETG / Rapid PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PETG / Rapid PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PETG / Rapid PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PETG / Rapid PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA / PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA / PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA / PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA / PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA-CF / PETG-CF,0.4,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA-CF / PETG-CF,0.6,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,PLA-CF / PETG-CF,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,Silk PLA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,Silk PLA,0.4,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/silk-pla-11b25f/0.4mm/profile.json
+Uguess,Silk PLA,0.6,candidate,"Native Generic parent matched. hot_plate_temp_initial_layer: 60 -> 55; textured_plate_temp_initial_layer: 60 -> 55. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/silk-pla-11b25f/0.6mm/profile.json
+Uguess,Silk PLA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+Uguess,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/tpu-95a-3b13ce/0.4mm/profile.json
+Uguess,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/tpu-95a-3b13ce/0.6mm/profile.json
+Uguess,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/uguess/tpu-95a-3b13ce/0.8mm/profile.json
+YOOPAI,ABS / ASA,0.2,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,ABS / ASA,0.4,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,ABS / ASA,0.6,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,ABS / ASA,0.8,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,PETG / Transparent PETG,0.2,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,PETG / Transparent PETG,0.4,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,PETG / Transparent PETG,0.6,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,PETG / Transparent PETG,0.8,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,PETG HF,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/petg-hf-81bc22/0.2mm/profile.json
+YOOPAI,PETG HF,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/petg-hf-81bc22/0.4mm/profile.json
+YOOPAI,PETG HF,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/petg-hf-81bc22/0.6mm/profile.json
+YOOPAI,PETG HF,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 18 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/petg-hf-81bc22/0.8mm/profile.json
+YOOPAI,PLA+,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-b31dce/0.2mm/profile.json
+YOOPAI,PLA+,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-b31dce/0.4mm/profile.json
+YOOPAI,PLA+,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-b31dce/0.6mm/profile.json
+YOOPAI,PLA+,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 14 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-b31dce/0.8mm/profile.json
+YOOPAI,PLA+ Matte,0.2,candidate,"Native Generic parent matched. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-matte-335d9e/0.2mm/profile.json
+YOOPAI,PLA+ Matte,0.4,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 16 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-matte-335d9e/0.4mm/profile.json
+YOOPAI,PLA+ Matte,0.6,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-matte-335d9e/0.6mm/profile.json
+YOOPAI,PLA+ Matte,0.8,candidate,"Native Generic parent matched. filament_max_volumetric_speed: 20 -> 12. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/pla-matte-335d9e/0.8mm/profile.json
+YOOPAI,Silk PLA / Silk PLA+,0.2,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,Silk PLA / Silk PLA+,0.4,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,Silk PLA / Silk PLA+,0.6,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,Silk PLA / Silk PLA+,0.8,reference only,No unambiguous eligible material preset in the master library.,
+YOOPAI,TPU 95A,0.4,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/tpu-95a-3b13ce/0.4mm/profile.json
+YOOPAI,TPU 95A,0.6,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/tpu-95a-3b13ce/0.6mm/profile.json
+YOOPAI,TPU 95A,0.8,candidate,"Native Generic parent matched. hot_plate_temp: 50 -> 35; hot_plate_temp_initial_layer: 50 -> 35; textured_plate_temp: 50 -> 35; textured_plate_temp_initial_layer: 50 -> 35. Chamber, pressure advance and retraction inherit native settings. Calibrate before printing.",brands/yoopai/tpu-95a-3b13ce/0.8mm/profile.json

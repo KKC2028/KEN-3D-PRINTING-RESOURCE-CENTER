@@ -1,0 +1,18 @@
+416 pairs; 832 files. Native X-Max 3 manifest, machine and filament inheritance validated against provided archive; base IDs, printer/nozzle/material compatibility, temperature ranges and hashes checked. Generic test actual export validated; other printer anchors rejected. All 987 catalog detail views tested using mock DOM; no other printer JSON or settings shown. 571 unavailable entries contain no original JSON or links. No live Windows GUI, QIDI Studio import or physical print test.
+test_actual_generic_export (__main__.Tests.test_actual_generic_export) ... ok
+test_catalog (__main__.Tests.test_catalog) ... ok
+test_conflict (__main__.Tests.test_conflict) ... ok
+test_discover (__main__.Tests.test_discover) ... ok
+test_failure (__main__.Tests.test_failure) ... ok
+test_full (__main__.Tests.test_full) ... ok
+test_model_gate (__main__.Tests.test_model_gate) ... ok
+test_modified (__main__.Tests.test_modified) ... ok
+test_names (__main__.Tests.test_names) ... ok
+test_other_printer_rejected (__main__.Tests.test_other_printer_rejected) ... ok
+test_pilot_duplicates_and_backup (__main__.Tests.test_pilot_duplicates_and_backup) ... ok
+test_wrong_base (__main__.Tests.test_wrong_base) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 5.272s
+
+OK
