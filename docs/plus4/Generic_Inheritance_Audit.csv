@@ -1,0 +1,489 @@
+﻿brand,model,nozzle,previous_parent,new_parent,status,adjustments
+AMOLEN,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+AMOLEN,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+AMOLEN,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+AMOLEN,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+AMOLEN,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+AMOLEN,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+AMOLEN,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+ANYCUBIC,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+ANYCUBIC,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+ANYCUBIC,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+ANYCUBIC,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+ANYCUBIC,High-Speed PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ANYCUBIC,High-Speed PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,High-Speed PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,High-Speed PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,High-Speed PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ANYCUBIC,High-Speed PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ANYCUBIC,High-Speed PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+ANYCUBIC,High-Speed PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+ANYCUBIC,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ANYCUBIC,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+ANYCUBIC,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+ANYCUBIC,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+ANYCUBIC,PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ANYCUBIC,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ANYCUBIC,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ANYCUBIC,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+ANYCUBIC,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ANYCUBIC,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+ANYCUBIC,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+BIQU,High-Speed PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+BIQU,High-Speed PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+BIQU,High-Speed PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+BIQU,High-Speed PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+BIQU,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+BIQU,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+BIQU,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+BIQU,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+BIQU,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+BIQU,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+BIQU,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+BIQU,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+BIQU,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+CC3D,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+CC3D,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+CC3D,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+CC3D,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+CC3D,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+CC3D,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+CC3D,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Creality,CR-ABS,0.2,Generic ABS @Qidi X-Plus 4 0.2 nozzle,Generic ABS @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Creality,CR-ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Creality,CR-ABS,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Creality,CR-ABS,0.8,Generic ABS @Qidi X-Plus 4 0.8 nozzle,Generic ABS @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Creality,CR-PLA Matte,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Creality,CR-PLA Matte,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Creality,CR-PLA Matte,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Creality,CR-PLA Matte,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Creality,HP-ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Creality,HP-ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Creality,HP-ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Creality,HP-ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Creality,Hyper ABS,0.2,Generic ABS @Qidi X-Plus 4 0.2 nozzle,Generic ABS @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Creality,Hyper ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Creality,Hyper ABS,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Creality,Hyper ABS,0.8,Generic ABS @Qidi X-Plus 4 0.8 nozzle,Generic ABS @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Creality,Hyper PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Creality,Hyper PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Creality,Hyper PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Creality,Hyper PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Creality,Hyper PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Creality,Hyper PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Creality,Hyper PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Creality,Hyper PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+DEEPLEE,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+DEEPLEE,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+DEEPLEE,PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+DEEPLEE,PLA Pro,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+DEEPLEE,Rapid PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+DEEPLEE,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ELEGOO,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ELEGOO,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+ELEGOO,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+ELEGOO,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+ELEGOO,PLA Pro,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ELEGOO,PLA Pro,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ELEGOO,PLA Pro,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+ELEGOO,PLA Pro,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+ELEGOO,PLA-CF,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+ELEGOO,PLA-CF,0.6,QIDI PLA-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+ELEGOO,PLA-CF,0.8,QIDI PLA-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+ELEGOO,Rapid PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ELEGOO,Rapid PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ELEGOO,Rapid PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ELEGOO,Rapid PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+ELEGOO,Rapid PLA+,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA+ @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+ELEGOO,Rapid PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+ELEGOO,Rapid PLA+,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+ELEGOO,Rapid PLA+,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+ELEGOO,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+ELEGOO,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ABS Archive Starting Point,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ABS+ Archive Starting Point,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ABS+HS Archive Starting Point,0.4,QIDI ABS Rapido @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 22 -> 17
+eSUN,ASA+ Archive Starting Point,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+eSUN,eASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+eSUN,eASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+eSUN,eASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+eSUN,eASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+eSUN,ePC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ePC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ePC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+eSUN,ePETG+HS,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePETG+HS,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,ePETG+HS,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,ePETG+HS,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,ePLA-HS,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePLA-HS,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ePLA-HS,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ePLA-HS,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+eSUN,ePLA-LW,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePLA-LW,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ePLA-LW,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ePLA-LW,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+eSUN,ePLA-Matte,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePLA-Matte,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+eSUN,ePLA-Matte,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+eSUN,ePLA-Matte,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+eSUN,ePLA-Silk,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ePLA-Silk,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ePLA-ST,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,ePLA-ST,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,ePLA-ST,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,ePLA-ST,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+eSUN,eTPU-95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,eTPU-95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+eSUN,eTPU-95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+eSUN,PA12-CF Archive Starting Point,0.4,QIDI PA12-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PA12-CF. No QIDI-branded substitution.
+eSUN,PA6-CF Archive Starting Point,0.4,QIDI PA6-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PA6-CF. No QIDI-branded substitution.
+eSUN,PET-CF Archive Starting Point,0.4,QIDI PET-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PET-CF. No QIDI-branded substitution.
+eSUN,PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+eSUN,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,PETG Archive Starting Point,0.4,Generic PETG @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,PETG+HS Archive Starting Point,0.4,QIDI PETG Rapido @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 12
+eSUN,PETG-Basic Archive Starting Point,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+eSUN,PETG-CF Archive Starting Point,0.4,QIDI PETG-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+eSUN,PETG-HS Archive Starting Point,0.4,QIDI PETG Rapido @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 12
+eSUN,PETG-Matte Archive Starting Point,0.4,Generic PETG @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,PLA+ Archive Starting Point,0.4,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,PLA+HS Archive Starting Point,0.4,QIDI PLA Rapido @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 24 -> 12
+eSUN,PLA-Basic Archive Starting Point,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,PLA-CF Archive Starting Point,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+eSUN,PLA-HS Archive Starting Point,0.4,QIDI PLA Rapido @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 24 -> 14
+eSUN,PLA-Matte Archive Starting Point,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+eSUN,PLA-Silk Archive Starting Point,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,PLA-ST Archive Starting Point,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+eSUN,TPU-95A Archive Starting Point,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Flashforge,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Flashforge,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Flashforge,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Flashforge,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Flashforge,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Flashforge,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Flashforge,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Flashforge,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Flashforge,PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Flashforge,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Flashforge,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Flashforge,PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Flashforge,Rapid PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Flashforge,Rapid PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Flashforge,Rapid PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Flashforge,Rapid PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Flashforge,Rapid PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Flashforge,Rapid PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Flashforge,Rapid PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Flashforge,Rapid PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Flashforge,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Flashforge,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Flashforge,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Flashforge,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Flashforge,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Generic,Custom ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Generic,Custom ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Generic,Custom PETG+,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Generic,Custom PETG-CF,0.4,QIDI PETG-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+Generic,Custom PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Generic,Custom PLA-CF,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+Generic,Custom Silk PLA+,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+GIANTARM,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+GIANTARM,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+GIANTARM,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+GIANTARM,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+GIANTARM,PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+GIANTARM,PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+GIANTARM,PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+GIANTARM,PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+GIANTARM,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+GIANTARM,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+GIANTARM,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+HATCHBOX,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+HATCHBOX,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+HATCHBOX,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+HATCHBOX,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+HATCHBOX,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+HATCHBOX,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+HATCHBOX,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+HATCHBOX,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+HATCHBOX,PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+HATCHBOX,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+HATCHBOX,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+HATCHBOX,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+HATCHBOX,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+HATCHBOX,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+HATCHBOX,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+HATCHBOX,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+HATCHBOX,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+IEMAI,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+IEMAI,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+IEMAI,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+IEMAI,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+IEMAI,CF-PLA,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+IEMAI,CF-PLA,0.6,QIDI PLA-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+IEMAI,CF-PLA,0.8,QIDI PLA-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+IEMAI,PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+IEMAI,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+IEMAI,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+IEMAI,PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+IEMAI,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+IEMAI,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+IEMAI,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Inland,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inland,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inland,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inland,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inland,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 14
+Inland,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Inland,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Inland,PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inland,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inland,PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Inland,PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PETG+ High-Speed,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,PETG+ High-Speed,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PETG+ High-Speed,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PETG+ High-Speed,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inland,PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inland,PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inland,PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Inland,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inland,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inland,Tough PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Inland,Tough PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inland,Tough PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inland,Tough PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Inland,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inland,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inland,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Insignia,ABS,0.2,Generic ABS @Qidi X-Plus 4 0.2 nozzle,Generic ABS @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Insignia,ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Insignia,ABS,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Insignia,ABS,0.8,Generic ABS @Qidi X-Plus 4 0.8 nozzle,Generic ABS @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Insignia,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Insignia,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Insignia,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Insignia,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Insignia,PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Insignia,PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Insignia,PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Insignia,PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Insignia,PLA+,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA+ @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Insignia,PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Insignia,PLA+,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Insignia,PLA+,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Insignia,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Insignia,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Insignia,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Insignia,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Insignia,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Inslogic,ABS FR V0,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,ABS FR V0,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inslogic,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Inslogic,Galaxy PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,Galaxy PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,High-Speed Marble PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,High-Speed Marble PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,High-Speed PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,High-Speed PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,High-Speed PLA Pro,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,High-Speed PLA Pro,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 17 -> 14
+Inslogic,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Inslogic,Multicolor Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,Multicolor Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,PC-ABS,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,PC-ABS,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,PETG Pro,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inslogic,PETG Pro,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Inslogic,PLA Pro,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,PLA Pro,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Inslogic,WoodFill PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Inslogic,WoodFill PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+iSANMATE,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+iSANMATE,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+iSANMATE,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+iSANMATE,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+iSANMATE,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+iSANMATE,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+iSANMATE,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Overture,ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Overture,ABS,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Overture,ABS,0.8,Generic ABS @Qidi X-Plus 4 0.8 nozzle,Generic ABS @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Overture,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Overture,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Overture,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Overture,High Speed PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Overture,High Speed PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Overture,High Speed PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Overture,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Overture,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Overture,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Overture,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Overture,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Overture,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Overture,PETG-CF,0.4,QIDI PETG-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+Overture,PETG-CF,0.6,QIDI PETG-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+Overture,PETG-CF,0.8,QIDI PETG-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+Overture,PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Overture,PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Overture,PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Overture,PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Overture,PLA+,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Overture,PLA+,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Overture,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Overture,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Polymaker,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+Polymaker,Panchroma Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Polymaker,Panchroma Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Polymaker,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Polymaker,PolyLite ABS,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Polymaker,PolyMax PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+RepRapper,Carbon Fiber PLA,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+RepRapper,Carbon Fiber PLA,0.6,QIDI PLA-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+RepRapper,Carbon Fiber PLA,0.8,QIDI PLA-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+RepRapper,Dual-Color Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+RepRapper,Dual-Color Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+RepRapper,Dual-Color Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+RepRapper,Dual-Color Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+RepRapper,Electrically Conductive PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+RepRapper,Electrically Conductive PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+RepRapper,Electrically Conductive PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+RepRapper,Glow-in-the-Dark PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+RepRapper,Glow-in-the-Dark PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+RepRapper,Glow-in-the-Dark PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+RepRapper,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+RepRapper,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+RepRapper,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+Snapmaker,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Snapmaker,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Snapmaker,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Snapmaker,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Snapmaker,PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Snapmaker,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Snapmaker,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Snapmaker,PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Snapmaker,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Snapmaker,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Snapmaker,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Snapmaker,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Snapmaker,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+SOLEYIN,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SOLEYIN,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 17 -> 14
+SOLEYIN,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+SOLEYIN,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+SOLEYIN,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SOLEYIN,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SOLEYIN,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SOLEYIN,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SOLEYIN,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Sovol,High-Speed PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Sovol,High-Speed PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Sovol,High-Speed PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Sovol,High-Speed PLA,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+Sovol,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Sovol,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Sovol,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Sovol,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Sovol,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Sovol,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Sovol,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Sovol,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Sovol,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+SUNLU,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+SUNLU,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+SUNLU,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+SUNLU,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+SUNLU,High-Speed Matte PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SUNLU,High-Speed Matte PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,High-Speed Matte PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,High-Speed Matte PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,High-Speed PLA,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SUNLU,High-Speed PLA,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SUNLU,High-Speed PLA,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SUNLU,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SUNLU,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 14
+SUNLU,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+SUNLU,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+SUNLU,PC,0.2,Generic PC @Qidi X-Plus 4 0.2 nozzle,Generic PC @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SUNLU,PC,0.4,Generic PC @Qidi X-Plus 4 0.4 nozzle,Generic PC @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SUNLU,PC,0.6,Generic PC @Qidi X-Plus 4 0.6 nozzle,Generic PC @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SUNLU,PC,0.8,Generic PC @Qidi X-Plus 4 0.8 nozzle,Generic PC @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+SUNLU,PETG,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+SUNLU,PETG,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,PETG,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,PETG,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+SUNLU,PETG-CF10,0.4,QIDI PETG-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+SUNLU,PETG-CF10,0.6,QIDI PETG-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+SUNLU,PETG-CF10,0.8,QIDI PETG-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PETG-CF. No QIDI-branded substitution.
+SUNLU,PLA-CF,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+SUNLU,PLA-CF,0.6,QIDI PLA-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+SUNLU,PLA-CF,0.8,QIDI PLA-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+SUNLU,Silk PLA+,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SUNLU,Silk PLA+,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SUNLU,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+SUNLU,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+SUNLU,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+TINMORRY,95A TPU,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+TINMORRY,95A TPU,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+TINMORRY,95A TPU,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+TINMORRY,ABS-Pro,0.2,Generic ABS @Qidi X-Plus 4 0.2 nozzle,Generic ABS @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+TINMORRY,ABS-Pro,0.4,Generic ABS @Qidi X-Plus 4 0.4 nozzle,Generic ABS @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+TINMORRY,ABS-Pro,0.6,Generic ABS @Qidi X-Plus 4 0.6 nozzle,Generic ABS @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+TINMORRY,ABS-Pro,0.8,Generic ABS @Qidi X-Plus 4 0.8 nozzle,Generic ABS @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+TINMORRY,ASA,0.2,QIDI ASA @Qidi X-Plus 4 0.2 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+TINMORRY,ASA,0.4,QIDI ASA @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+TINMORRY,ASA,0.6,QIDI ASA @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+TINMORRY,ASA,0.8,QIDI ASA @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for ASA. No QIDI-branded substitution.
+TINMORRY,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+TINMORRY,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+TINMORRY,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+TINMORRY,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+TINMORRY,PLA-CF,0.4,QIDI PLA-CF @Qidi X-Plus 4 0.4 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+TINMORRY,PLA-CF,0.6,QIDI PLA-CF @Qidi X-Plus 4 0.6 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+TINMORRY,PLA-CF,0.8,QIDI PLA-CF @Qidi X-Plus 4 0.8 nozzle,,HOLD,No native Generic parent for PLA-CF. No QIDI-branded substitution.
+Uguess,High-Speed PLA+,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA+ @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Uguess,High-Speed PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Uguess,High-Speed PLA+,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Uguess,High-Speed PLA+,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+Uguess,Matte PLA,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+Uguess,Matte PLA,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 14
+Uguess,Matte PLA,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Uguess,Matte PLA,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 14
+Uguess,Silk PLA,0.4,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Uguess,Silk PLA,0.6,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,Generic PLA Silk @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Uguess,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+Uguess,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+Uguess,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,
+YOOPAI,PETG HF,0.2,QIDI PETG Basic @Qidi X-Plus 4 0.2 nozzle,Generic PETG @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+YOOPAI,PETG HF,0.4,QIDI PETG Basic @Qidi X-Plus 4 0.4 nozzle,Generic PETG @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+YOOPAI,PETG HF,0.6,QIDI PETG Basic @Qidi X-Plus 4 0.6 nozzle,Generic PETG @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+YOOPAI,PETG HF,0.8,QIDI PETG Basic @Qidi X-Plus 4 0.8 nozzle,Generic PETG @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 15 -> 12
+YOOPAI,PLA+,0.2,Generic PLA @Qidi X-Plus 4 0.2 nozzle,Generic PLA+ @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+YOOPAI,PLA+,0.4,Generic PLA @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+YOOPAI,PLA+,0.6,Generic PLA @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+YOOPAI,PLA+,0.8,Generic PLA @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 14 -> 12
+YOOPAI,PLA+ Matte,0.2,QIDI PLA Matte Basic @Qidi X-Plus 4 0.2 nozzle,Generic PLA+ @Qidi X-Plus 4 0.2 nozzle,CANDIDATE,
+YOOPAI,PLA+ Matte,0.4,QIDI PLA Matte Basic @Qidi X-Plus 4 0.4 nozzle,Generic PLA+ @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,filament_max_volumetric_speed: 16 -> 12
+YOOPAI,PLA+ Matte,0.6,QIDI PLA Matte Basic @Qidi X-Plus 4 0.6 nozzle,Generic PLA+ @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 12
+YOOPAI,PLA+ Matte,0.8,QIDI PLA Matte Basic @Qidi X-Plus 4 0.8 nozzle,Generic PLA+ @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,filament_max_volumetric_speed: 18 -> 12
+YOOPAI,TPU 95A,0.4,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.4 nozzle,CANDIDATE,
+YOOPAI,TPU 95A,0.6,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.6 nozzle,CANDIDATE,
+YOOPAI,TPU 95A,0.8,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,Generic TPU 95A @Qidi X-Plus 4 0.8 nozzle,CANDIDATE,

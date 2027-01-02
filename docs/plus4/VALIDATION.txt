@@ -1,0 +1,18 @@
+416 renamed profiles, 832 files. No installed name begins KEN. 10 native collisions avoided with (Custom). All settings except name and filament_settings_id unchanged from v1.1.0; all INFO identical. Actual Generic user export detected. 12 simulated backend tests passed. Mock-DOM navigation and JSON checks passed. No live Windows or Studio import test in this revision, no physical printing.
+test_actual_generic_export (__main__.Tests.test_actual_generic_export) ... ok
+test_actual_plus4_sample_rejected (__main__.Tests.test_actual_plus4_sample_rejected) ... ok
+test_catalog (__main__.Tests.test_catalog) ... ok
+test_conflict (__main__.Tests.test_conflict) ... ok
+test_correct_alias (__main__.Tests.test_correct_alias) ... ok
+test_discover (__main__.Tests.test_discover) ... ok
+test_failure (__main__.Tests.test_failure) ... ok
+test_full (__main__.Tests.test_full) ... ok
+test_model_gate (__main__.Tests.test_model_gate) ... ok
+test_modified (__main__.Tests.test_modified) ... ok
+test_names (__main__.Tests.test_names) ... ok
+test_pilot_duplicates_and_backup (__main__.Tests.test_pilot_duplicates_and_backup) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 5.074s
+
+OK

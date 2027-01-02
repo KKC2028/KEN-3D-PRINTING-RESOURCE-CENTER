@@ -1,0 +1,6 @@
+1. Extract this ZIP.
+2. Copy the entire plus4 folder into your existing repository docs folder.
+3. Commit the new docs/plus4 folder (use a local Git checkout or GitHub Desktop for the many files). Do not replace docs/index.html with plus4/index.html.
+4. GitHub Pages entry point: /KEN-3D-PRINTING-RESOURCE-CENTER/plus4/
+5. Add a link to plus4/index.html manually to the existing docs/index.html if desired.
+The library includes 416 experimental presets, 571 reference-only entries and installer v1.1.1. No live GitHub deployment or physical print testing performed.
