@@ -1,0 +1,36 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "eSUN PETG+HS Archive Starting Point @Qidi X-Max 3 0.4 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PETG @Qidi X-Max 3 0.4 nozzle",
+    "name": "eSUN PETG+HS Archive Starting Point @Qidi X-Max 3 0.4 nozzle",
+    "version": "2.7.2.73",
+    "filament_max_volumetric_speed": [
+        "12"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "hot_plate_temp": [
+        "70"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "70"
+    ],
+    "nozzle_temperature": [
+        "260"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "260"
+    ],
+    "textured_plate_temp": [
+        "70"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "70"
+    ]
+}

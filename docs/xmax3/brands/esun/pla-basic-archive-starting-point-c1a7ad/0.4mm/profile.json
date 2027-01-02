@@ -1,0 +1,33 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard"
+    ],
+    "filament_settings_id": [
+        "eSUN PLA-Basic Archive Starting Point @Qidi X-Max 3 0.4 nozzle"
+    ],
+    "from": "User",
+    "inherits": "Generic PLA @Qidi X-Max 3 0.4 nozzle",
+    "name": "eSUN PLA-Basic Archive Starting Point @Qidi X-Max 3 0.4 nozzle",
+    "version": "2.7.2.73",
+    "filament_flow_ratio": [
+        "0.98"
+    ],
+    "filament_max_volumetric_speed": [
+        "14"
+    ],
+    "filament_vendor": [
+        "eSUN"
+    ],
+    "hot_plate_temp": [
+        "60"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "60"
+    ],
+    "textured_plate_temp": [
+        "60"
+    ],
+    "textured_plate_temp_initial_layer": [
+        "60"
+    ]
+}
